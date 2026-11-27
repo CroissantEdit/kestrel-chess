@@ -33,13 +33,14 @@ engine:
     offer_draw_pieces: 10
 
   online_moves:
+    max_depth: 12
     max_out_of_book_moves: 10
     max_retries: 2
     chessdb_book:
       enabled: true
       min_time: 20
       max_time: 10800
-      move_quality: "good"
+      move_quality: "best"
       min_depth: 20
     lichess_cloud_analysis:
       enabled: true
