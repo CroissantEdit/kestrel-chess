@@ -1,0 +1,48 @@
+torch=2.11.0+cu128 device=cuda
+NVIDIA GeForce RTX 3060 Ti
+architecture: HL=256 inputs=3072 outputs=8
+Loaded 4,303,646 records (0.138 GB) in 0.11s; permutation adds 0.017 GB
+sb=1/40 loss=0.0047846 pos/s=1,016,342 elapsed=16.1s lr=0.0009984771 wdl=0.2000
+sb=2/40 loss=0.0028718 pos/s=1,187,170 elapsed=29.9s lr=0.0009939115 wdl=0.2000
+sb=3/40 loss=0.0023864 pos/s=1,262,598 elapsed=42.9s lr=0.0009863315 wdl=0.2000
+sb=4/40 loss=0.0021011 pos/s=1,291,008 elapsed=55.6s lr=0.0009757838 wdl=0.2000
+sb=5/40 loss=0.0019091 pos/s=1,128,507 elapsed=70.1s lr=0.0009623334 wdl=0.2000
+sb=6/40 loss=0.0017583 pos/s=1,097,737 elapsed=85.0s lr=0.0009460632 wdl=0.2000
+sb=7/40 loss=0.0016474 pos/s=1,094,132 elapsed=100.0s lr=0.0009270736 wdl=0.2000
+sb=8/40 loss=0.0015608 pos/s=1,093,485 elapsed=115.0s lr=0.0009054817 wdl=0.2000
+sb=9/40 loss=0.0014927 pos/s=1,063,229 elapsed=130.4s lr=0.0008814205 wdl=0.2000
+sb=10/40 loss=0.0014371 pos/s=1,128,544 elapsed=144.9s lr=0.0008550385 wdl=0.2000
+Saved ..\nets\n0\n0-sb10.pt and .knn
+sb=11/40 loss=0.0013842 pos/s=1,118,737 elapsed=159.6s lr=0.0008264982 wdl=0.2000
+sb=12/40 loss=0.0013431 pos/s=1,067,755 elapsed=175.0s lr=0.0007959757 wdl=0.2000
+sb=13/40 loss=0.0013067 pos/s=943,497 elapsed=192.3s lr=0.0007636592 wdl=0.2000
+sb=14/40 loss=0.0012777 pos/s=1,146,105 elapsed=206.6s lr=0.0007297478 wdl=0.2000
+sb=15/40 loss=0.0012502 pos/s=1,163,563 elapsed=220.7s lr=0.0006944507 wdl=0.2000
+sb=16/40 loss=0.0012231 pos/s=1,249,120 elapsed=233.8s lr=0.0006579856 wdl=0.2000
+sb=17/40 loss=0.0011982 pos/s=1,011,359 elapsed=250.0s lr=0.0006205772 wdl=0.2000
+sb=18/40 loss=0.0011793 pos/s=1,090,988 elapsed=265.0s lr=0.0005824562 wdl=0.2000
+sb=19/40 loss=0.0011597 pos/s=1,110,498 elapsed=279.8s lr=0.0005438576 wdl=0.2000
+sb=20/40 loss=0.0011442 pos/s=1,108,011 elapsed=294.6s lr=0.0005050194 wdl=0.2000
+Saved ..\nets\n0\n0-sb20.pt and .knn
+sb=21/40 loss=0.0011279 pos/s=1,083,512 elapsed=309.7s lr=0.0004661812 wdl=0.2000
+sb=22/40 loss=0.0011099 pos/s=1,101,288 elapsed=324.6s lr=0.0004275822 wdl=0.2000
+sb=23/40 loss=0.0010972 pos/s=1,104,961 elapsed=339.4s lr=0.0003894606 wdl=0.2000
+sb=24/40 loss=0.0010855 pos/s=1,100,806 elapsed=354.3s lr=0.0003520514 wdl=0.2000
+sb=25/40 loss=0.0010739 pos/s=1,124,788 elapsed=368.9s lr=0.0003155852 wdl=0.2000
+sb=26/40 loss=0.0010637 pos/s=1,108,356 elapsed=383.7s lr=0.0002802868 wdl=0.2000
+sb=27/40 loss=0.0010512 pos/s=1,098,055 elapsed=398.6s lr=0.000246374 wdl=0.2000
+sb=28/40 loss=0.0010423 pos/s=1,100,373 elapsed=413.5s lr=0.0002140557 wdl=0.2000
+sb=29/40 loss=0.0010347 pos/s=1,064,173 elapsed=428.9s lr=0.0001835313 wdl=0.2000
+sb=30/40 loss=0.0010273 pos/s=1,081,952 elapsed=444.0s lr=0.000154989 wdl=0.2000
+Saved ..\nets\n0\n0-sb30.pt and .knn
+sb=31/40 loss=0.0010206 pos/s=1,130,437 elapsed=458.5s lr=0.0001286047 wdl=0.2000
+sb=32/40 loss=0.0010129 pos/s=1,083,665 elapsed=473.7s lr=0.0001045412 wdl=0.2000
+sb=33/40 loss=0.0010077 pos/s=1,063,163 elapsed=489.1s lr=8.294667e-05 wdl=0.2000
+sb=34/40 loss=0.0010030 pos/s=1,099,067 elapsed=504.0s lr=6.395442e-05 wdl=0.2000
+sb=35/40 loss=0.0009996 pos/s=1,085,311 elapsed=519.1s lr=4.768149e-05 wdl=0.2000
+sb=36/40 loss=0.0009955 pos/s=1,090,801 elapsed=534.1s lr=3.422823e-05 wdl=0.2000
+sb=37/40 loss=0.0009925 pos/s=1,073,823 elapsed=549.4s lr=2.367757e-05 wdl=0.2000
+sb=38/40 loss=0.0009909 pos/s=1,148,046 elapsed=563.6s lr=1.609458e-05 wdl=0.2000
+sb=39/40 loss=0.0009892 pos/s=1,164,013 elapsed=577.7s lr=1.1526e-05 wdl=0.2000
+sb=40/40 loss=0.0009877 pos/s=1,119,153 elapsed=592.3s lr=1e-05 wdl=0.2000
+Saved ..\nets\n0\n0-sb40.pt and .knn

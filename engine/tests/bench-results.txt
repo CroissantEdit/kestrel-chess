@@ -1,0 +1,43 @@
+bench 1 depth 10 score 26 best b1c3 nodes 6932
+bench 2 depth 10 score -39 best d5e6 nodes 73695
+bench 3 depth 10 score 30 best b4f4 nodes 14406
+bench 4 depth 10 score -462 best c4c5 nodes 8225
+bench 5 depth 10 score 565 best d7c8q nodes 8783
+bench 6 depth 10 score 75 best b2b4 nodes 42914
+bench 7 depth 10 score 355 best e4d4 nodes 3074
+bench 8 depth 10 score 331 best e5e4 nodes 2177
+bench 9 depth 10 score 8 best a2a4 nodes 24547
+bench 10 depth 10 score 29 best e1g1 nodes 17887
+bench 11 depth 10 score 637 best d1d6 nodes 11090
+bench 12 depth 10 score 0 best d4e3 nodes 134
+bench 13 depth 10 score 946 best g2g4 nodes 12054
+bench 14 depth 10 score 8 best f1b5 nodes 27861
+bench 15 depth 10 score 14 best c1f4 nodes 23427
+bench 16 depth 10 score -1 best e4f3 nodes 2331
+bench 17 depth 10 score 1047 best a2a4 nodes 13142
+bench 18 depth 10 score 1301 best d1d5 nodes 9476
+bench 19 depth 10 score 542 best d2d3 nodes 10113
+bench 20 depth 10 score 30999 best f7f8 nodes 275
+312543 nodes 993319 nps
+
+bench 1 depth 10 score 26 best b1c3 nodes 6932
+bench 2 depth 10 score -39 best d5e6 nodes 73695
+bench 3 depth 10 score 30 best b4f4 nodes 14406
+bench 4 depth 10 score -462 best c4c5 nodes 8225
+bench 5 depth 10 score 565 best d7c8q nodes 8783
+bench 6 depth 10 score 75 best b2b4 nodes 42914
+bench 7 depth 10 score 355 best e4d4 nodes 3074
+bench 8 depth 10 score 331 best e5e4 nodes 2177
+bench 9 depth 10 score 8 best a2a4 nodes 24547
+bench 10 depth 10 score 29 best e1g1 nodes 17887
+bench 11 depth 10 score 637 best d1d6 nodes 11090
+bench 12 depth 10 score 0 best d4e3 nodes 134
+bench 13 depth 10 score 946 best g2g4 nodes 12054
+bench 14 depth 10 score 8 best f1b5 nodes 27861
+bench 15 depth 10 score 14 best c1f4 nodes 23427
+bench 16 depth 10 score -1 best e4f3 nodes 2331
+bench 17 depth 10 score 1047 best a2a4 nodes 13142
+bench 18 depth 10 score 1301 best d1d5 nodes 9476
+bench 19 depth 10 score 542 best d2d3 nodes 10113
+bench 20 depth 10 score 30999 best f7f8 nodes 275
+312543 nodes 1046392 nps

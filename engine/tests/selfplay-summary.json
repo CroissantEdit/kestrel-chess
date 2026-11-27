@@ -1,0 +1,13 @@
+{
+  "games": 20,
+  "legal_plies": 2613,
+  "terminations": {
+    "adjudication": 14,
+    "normal": 6
+  },
+  "crashes": 0,
+  "illegal_moves": 0,
+  "time_losses": 0,
+  "tc": "2+0.02",
+  "concurrency": 4
+}

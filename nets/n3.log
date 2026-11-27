@@ -1,0 +1,29 @@
+torch=2.11.0+cu128 device=cuda
+NVIDIA GeForce RTX 3060 Ti
+architecture: HL=1024 inputs=3072 outputs=8
+Loaded 252,175,805 records (8.070 GB) in 12.20s; permutation adds 1.009 GB
+sb=1/20 loss=0.0035556 pos/s=319,454 elapsed=313.1s lr=0.0009939076 wdl=0.3000
+sb=2/20 loss=0.0029445 pos/s=417,023 elapsed=552.9s lr=0.0009757765 wdl=0.3000
+sb=3/20 loss=0.0027636 pos/s=139,057 elapsed=1272.1s lr=0.0009460531 wdl=0.3000
+sb=4/20 loss=0.0026718 pos/s=330,103 elapsed=1575.1s lr=0.0009054694 wdl=0.3000
+Saved ..\nets\n3\n3-sb4.pt and .knn
+sb=5/20 loss=0.0026251 pos/s=390,851 elapsed=1831.2s lr=0.0008550246 wdl=0.3000
+sb=6/20 loss=0.0025180 pos/s=201,283 elapsed=2328.1s lr=0.0007959609 wdl=0.3000
+sb=7/20 loss=0.0025121 pos/s=418,734 elapsed=2566.9s lr=0.0007297327 wdl=0.3000
+sb=8/20 loss=0.0024508 pos/s=329,605 elapsed=2870.4s lr=0.0006579707 wdl=0.3000
+Saved ..\nets\n3\n3-sb8.pt and .knn
+sb=9/20 loss=0.0024140 pos/s=418,953 elapsed=3110.0s lr=0.000582442 wdl=0.3000
+sb=10/20 loss=0.0024072 pos/s=417,551 elapsed=3349.5s lr=0.0005050064 wdl=0.3000
+sb=11/20 loss=0.0023298 pos/s=169,436 elapsed=3939.7s lr=0.0004275706 wdl=0.3000
+sb=12/20 loss=0.0023338 pos/s=415,568 elapsed=4180.4s lr=0.0003520414 wdl=0.3000
+Saved ..\nets\n3\n3-sb12.pt and .knn
+sb=13/20 loss=0.0022974 pos/s=383,500 elapsed=4441.6s lr=0.0002802787 wdl=0.3000
+sb=14/20 loss=0.0022648 pos/s=418,586 elapsed=4680.5s lr=0.0002140494 wdl=0.3000
+sb=15/20 loss=0.0022658 pos/s=418,645 elapsed=4919.4s lr=0.0001549844 wdl=0.3000
+sb=16/20 loss=0.0022187 pos/s=352,537 elapsed=5203.1s lr=0.0001045381 wdl=0.3000
+Saved ..\nets\n3\n3-sb16.pt and .knn
+sb=17/20 loss=0.0022177 pos/s=418,772 elapsed=5442.1s lr=6.395264e-05 wdl=0.3000
+sb=18/20 loss=0.0022058 pos/s=389,888 elapsed=5698.6s lr=3.422742e-05 wdl=0.3000
+sb=19/20 loss=0.0021878 pos/s=418,595 elapsed=5937.5s lr=1.609437e-05 wdl=0.3000
+sb=20/20 loss=0.0021876 pos/s=418,708 elapsed=6176.3s lr=1e-05 wdl=0.3000
+Saved ..\nets\n3\n3-sb20.pt and .knn

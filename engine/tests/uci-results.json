@@ -1,0 +1,36 @@
+{
+  "depth20": {
+    "seconds": 0.8810643000033451,
+    "info": "info depth 20 seldepth 31 multipv 1 score cp 11 nodes 748812 nps 850922 hashfull 59 time 880 pv e2e4 e7e5 g1f3 b8c6 b1c3 g8f6 a2a4 f8c5 f1c4 d7d6 d2d3 c8e6 c4e6 f7e6 c1e3 c5e3 f2e3"
+  },
+  "clock": {
+    "seconds": 0.5490178000036394,
+    "info": "info depth 18 seldepth 30 multipv 1 score cp 8 nodes 456058 nps 839885 hashfull 33 time 543 pv e2e4 e7e5 g1f3 b8c6 d2d4 e5d4 f3d4 g8f6 b1c3 a7a5 a2a4 f8c5 d4b3 c5d6 c1e3 e8g8"
+  },
+  "isready_seconds": 0.000264899994363077,
+  "stop_seconds": 0.00025179999647662044,
+  "ponderhit_seconds": 0.8694377000065288,
+  "threads4": {
+    "seconds": 0.27260240000032354,
+    "info": "info depth 20 seldepth 32 multipv 1 score cp 14 nodes 942002 nps 3991533 hashfull 71 time 236 pv b1c3 b8c6 d2d4 d7d5 g1f3 c8f5 c1f4 e7e6 e2e3 h7h5 f1d3 g8f6 f3e5 a7a6 a2a4 c6e5 f4e5 f8b4"
+  },
+  "instant_stop": "bestmove b1a3",
+  "mate2": {
+    "fen": "7k/8/5K2/8/8/8/4Q3/8 w - - 0 1",
+    "seconds": 0.00225279999722261,
+    "info": "info depth 10 seldepth 6 multipv 1 score mate 2 nodes 1374 nps 687000 hashfull 0 time 2 pv e2g4 h8h7 g4g7"
+  },
+  "go_mate2": {
+    "seconds": 0.002520499998354353,
+    "info": "info depth 1 seldepth 1 multipv 1 score mate 2 nodes 31 nps 31000 hashfull 0 time 1 pv e2g4"
+  },
+  "mate3": {
+    "fen": "7k/8/Q3K3/8/8/8/8/8 w - - 0 1",
+    "seconds": 0.01112529999227263,
+    "info": "info depth 10 seldepth 12 multipv 1 score mate 3 nodes 6083 nps 608300 hashfull 1 time 10 pv a6a7 h8g8 e6f6 g8h8 a7g7"
+  },
+  "go_mate3": {
+    "seconds": 0.0027937999984715134,
+    "info": "info depth 1 seldepth 1 multipv 1 score mate 3 nodes 26 nps 13000 hashfull 0 time 2 pv a6a7"
+  }
+}

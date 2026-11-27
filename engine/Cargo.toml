@@ -1,0 +1,19 @@
+[package]
+name = "kestrel"
+version = "1.0.0"
+edition = "2021"
+authors = ["Kestrel developers"]
+description = "Kestrel: a from-scratch UCI chess engine with NNUE evaluation"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+incremental = false
+
+[profile.dev]
+opt-level = 1

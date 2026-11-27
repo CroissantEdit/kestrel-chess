@@ -1,0 +1,50 @@
+# --- Large / generated -------------------------------------------------------
+data/
+*.kbin
+*.kbin_t*
+*.pt
+nets/n*/
+engine/target/
+deploy/.build/
+deploy/bin/
+trainer/.venv/
+trainer/checkpoints/
+trainer/test-artifacts/
+__pycache__/
+*.pyc
+
+# --- Third-party tools (download separately, see tools/TOOLS.md) --------------
+tools/engines/*
+!tools/engines/REFERENCE.md
+tools/books/
+tools/fastchess/
+tools/lichess-bot/
+
+# --- Secrets ------------------------------------------------------------------
+*.token
+.env
+.env.*
+**/lichess-bot/config.yml
+
+# --- AI agent / editor files --------------------------------------------------
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.codex/
+.cursor/
+.cursorrules
+.aider*
+.continue/
+.windsurf/
+.t3/
+.copilot/
+.github/copilot-instructions.md
+.vscode/
+.idea/
+*.swp
+
+# --- OS -----------------------------------------------------------------------
+Thumbs.db
+Desktop.ini
+.DS_Store

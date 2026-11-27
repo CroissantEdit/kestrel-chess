@@ -1,0 +1,98 @@
+Indexing opening suite...
+Started game 5 of 40 (K-avx2 vs K-avx512)
+Started game 1 of 40 (K-avx2 vs K-avx512)
+Started game 2 of 40 (K-avx512 vs K-avx2)
+Started game 4 of 40 (K-avx512 vs K-avx2)
+Started game 3 of 40 (K-avx2 vs K-avx512)
+Finished game 2 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 6 of 40 (K-avx512 vs K-avx2)
+Finished game 4 (K-avx512 vs K-avx2): 1-0 {White mates}
+Started game 7 of 40 (K-avx2 vs K-avx512)
+Finished game 3 (K-avx2 vs K-avx512): 1-0 {White mates}
+Started game 8 of 40 (K-avx512 vs K-avx2)
+Finished game 5 (K-avx2 vs K-avx512): 0-1 {Black mates}
+Started game 9 of 40 (K-avx2 vs K-avx512)
+Finished game 1 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by insufficient mating material}
+Started game 10 of 40 (K-avx512 vs K-avx2)
+Finished game 7 (K-avx2 vs K-avx512): 1-0 {White mates}
+Started game 11 of 40 (K-avx2 vs K-avx512)
+Finished game 8 (K-avx512 vs K-avx2): 0-1 {Black mates}
+Started game 12 of 40 (K-avx512 vs K-avx2)
+Finished game 6 (K-avx512 vs K-avx2): 1-0 {White mates}
+Started game 13 of 40 (K-avx2 vs K-avx512)
+Finished game 9 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 14 of 40 (K-avx512 vs K-avx2)
+Finished game 10 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by insufficient mating material}
+Started game 15 of 40 (K-avx2 vs K-avx512)
+Finished game 13 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 16 of 40 (K-avx512 vs K-avx2)
+Finished game 12 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by fifty moves rule}
+Started game 17 of 40 (K-avx2 vs K-avx512)
+Finished game 15 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 18 of 40 (K-avx512 vs K-avx2)
+Finished game 11 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 19 of 40 (K-avx2 vs K-avx512)
+Finished game 14 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by fifty moves rule}
+Started game 20 of 40 (K-avx512 vs K-avx2)
+Finished game 16 (K-avx512 vs K-avx2): 1-0 {White mates}
+Started game 21 of 40 (K-avx2 vs K-avx512)
+Finished game 19 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 22 of 40 (K-avx512 vs K-avx2)
+Finished game 17 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by insufficient mating material}
+Started game 23 of 40 (K-avx2 vs K-avx512)
+Finished game 18 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by insufficient mating material}
+Started game 24 of 40 (K-avx512 vs K-avx2)
+Finished game 24 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 25 of 40 (K-avx2 vs K-avx512)
+Finished game 20 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by fifty moves rule}
+--------------------------------------------------
+Results of K-avx2 vs K-avx512 (5+0.05, 2t, 64MB, 8moves_v3.pgn):
+Elo: -17.39 +/- 104.93, nElo: -26.04 +/- 152.27
+LOS: 36.87 %, DrawRatio: 70.00 %, PairsRatio: 0.50
+Games: 20, Wins: 3, Losses: 4, Draws: 13, Points: 9.5 (47.50 %)
+Ptnml(0-2): [1, 1, 7, 0, 1], WL/DD Ratio: 0.17
+--------------------------------------------------
+Started game 26 of 40 (K-avx512 vs K-avx2)
+Finished game 21 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by fifty moves rule}
+Started game 27 of 40 (K-avx2 vs K-avx512)
+Finished game 23 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by insufficient mating material}
+Started game 28 of 40 (K-avx512 vs K-avx2)
+Finished game 22 (K-avx512 vs K-avx2): 0-1 {Black mates}
+Started game 29 of 40 (K-avx2 vs K-avx512)
+Finished game 25 (K-avx2 vs K-avx512): 1-0 {White mates}
+Started game 30 of 40 (K-avx512 vs K-avx2)
+Finished game 28 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 31 of 40 (K-avx2 vs K-avx512)
+Finished game 26 (K-avx512 vs K-avx2): 1-0 {White mates}
+Started game 32 of 40 (K-avx512 vs K-avx2)
+Finished game 27 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by fifty moves rule}
+Started game 33 of 40 (K-avx2 vs K-avx512)
+Finished game 29 (K-avx2 vs K-avx512): 0-1 {Black mates}
+Started game 34 of 40 (K-avx512 vs K-avx2)
+Finished game 30 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 35 of 40 (K-avx2 vs K-avx512)
+Finished game 33 (K-avx2 vs K-avx512): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 36 of 40 (K-avx512 vs K-avx2)
+Finished game 31 (K-avx2 vs K-avx512): 1-0 {White mates}
+Started game 37 of 40 (K-avx2 vs K-avx512)
+Finished game 32 (K-avx512 vs K-avx2): 1-0 {White mates}
+Started game 38 of 40 (K-avx512 vs K-avx2)
+Finished game 34 (K-avx512 vs K-avx2): 1-0 {White mates}
+Started game 39 of 40 (K-avx2 vs K-avx512)
+Finished game 38 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 40 of 40 (K-avx512 vs K-avx2)
+Finished game 35 (K-avx2 vs K-avx512): 0-1 {Black mates}
+Finished game 36 (K-avx512 vs K-avx2): 0-1 {Black mates}
+Finished game 39 (K-avx2 vs K-avx512): 1-0 {White mates}
+Finished game 37 (K-avx2 vs K-avx512): 0-1 {Black mates}
+Finished game 40 (K-avx512 vs K-avx2): 1/2-1/2 {Draw by fifty moves rule}
+--------------------------------------------------
+Results of K-avx2 vs K-avx512 (5+0.05, 2t, 64MB, 8moves_v3.pgn):
+Elo: -17.39 +/- 64.12, nElo: -29.58 +/- 107.67
+LOS: 29.52 %, DrawRatio: 60.00 %, PairsRatio: 0.60
+Games: 40, Wins: 8, Losses: 10, Draws: 22, Points: 19.0 (47.50 %)
+Ptnml(0-2): [1, 4, 12, 2, 1], WL/DD Ratio: 0.50
+--------------------------------------------------
+Finished match
+Total Time: 00:02:27 (hours:minutes:seconds)
+

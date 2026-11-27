@@ -1,0 +1,622 @@
+Indexing opening suite...
+Started game 5 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Started game 6 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Started game 3 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Started game 4 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Started game 8 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Started game 7 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Started game 2 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Started game 1 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 2 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 9 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 7 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 10 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 4 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 11 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 1 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 12 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 3 (Kestrel-n3 vs Clover4.1_3585): 1-0 {White mates}
+Started game 13 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 8 (Koivisto9_3631 vs Kestrel-n3): 0-1 {Black mates}
+Started game 14 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 5 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 15 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 6 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 16 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 13 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 17 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 9 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 18 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 11 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 19 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 12 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 20 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 14 (Stormphrax3_3485 vs Kestrel-n3): 1-0 {White mates}
+Started game 21 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 10 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 22 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 15 (Kestrel-n3 vs Clover4.1_3585): 0-1 {Black mates}
+Started game 23 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 16 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 24 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 17 (Kestrel-n3 vs Stormphrax5_3616): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 25 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 21 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 26 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 18 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 27 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Warning; Bestmove does not match beginning of last PV - move d5b6 from Koivisto9_3631
+Info; info depth 16 seldepth 25 score cp -23 nodes 288290 nps 606926 time 474 hashfull 900 pv d5f6 e8d8 c4d3 h1b7 f6e4 b7a6 d3e3 d8f8
+Position; startpos
+Moves; c2c4 e7e5 g2g3 b8c6 b1c3 g7g6 f1g2 d7d6 d2d3 f8g7 a1b1 c8d7 b2b4 d8c8 b4b5 c6d8 h2h4 g8f6 g1f3 e8g8 a2a4 f6h5 a4a5 g8h8 e1g1 d7h3 e2e4 h3g4 c3d5 f7f5 e4f5 g6f5 d5e3 f5f4 e3g4 c8g4 f3g5 g4d1 f1d1 f4g3 f2g3 h5g3 g1h2 g3e2 a5a6 a8b8 c1e3 h7h6 e3a7 b8a8 a6b7 d8b7 g5e6 a8a7 e6f8 g7f8 b1a1 a7a1 d1a1 b7c5 a1a8 h8g7 a8a7 g7f6 a7c7 f8e7 c7c8 c5d3 b5b6 d3c5 b6b7 c5b7 g2b7 f6f5 h2h3 e2f4 h3g3 f4e2 g3f2 e2f4 f2f3 e7h4 c4c5 d6c5 c8c5 f5e6 c5a5 e6d6 a5a6 d6c5 a6h6 h4e1 h6c6 c5b4 c6c8 e1c3 f3f2 c3d4 f2e1 d4c5 b7e4 b4c3 e1d1 c3d4 e4b7 d4c4 b7h1 f4h5 h1g2 h5f4 g2f3 f4d5 c8e8 c5d4 f3h1
+Finished game 20 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 28 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Warning; Bestmove does not match beginning of last PV - move b6d5 from Koivisto9_3631
+Info; info depth 14 seldepth 21 score cp -39 nodes 205598 nps 812640 time 252 hashfull 900 pv c4c3 e4h7 c3c4 d1d2 c4c5 d2d3 b6d7 h7e4 c5d6 d3d2 d7f6 e4f5 d6c5 h8c8
+Position; startpos
+Moves; c2c4 e7e5 g2g3 b8c6 b1c3 g7g6 f1g2 d7d6 d2d3 f8g7 a1b1 c8d7 b2b4 d8c8 b4b5 c6d8 h2h4 g8f6 g1f3 e8g8 a2a4 f6h5 a4a5 g8h8 e1g1 d7h3 e2e4 h3g4 c3d5 f7f5 e4f5 g6f5 d5e3 f5f4 e3g4 c8g4 f3g5 g4d1 f1d1 f4g3 f2g3 h5g3 g1h2 g3e2 a5a6 a8b8 c1e3 h7h6 e3a7 b8a8 a6b7 d8b7 g5e6 a8a7 e6f8 g7f8 b1a1 a7a1 d1a1 b7c5 a1a8 h8g7 a8a7 g7f6 a7c7 f8e7 c7c8 c5d3 b5b6 d3c5 b6b7 c5b7 g2b7 f6f5 h2h3 e2f4 h3g3 f4e2 g3f2 e2f4 f2f3 e7h4 c4c5 d6c5 c8c5 f5e6 c5a5 e6d6 a5a6 d6c5 a6h6 h4e1 h6c6 c5b4 c6c8 e1c3 f3f2 c3d4 f2e1 d4c5 b7e4 b4c3 e1d1 c3d4 e4b7 d4c4 b7h1 f4h5 h1g2 h5f4 g2f3 f4d5 c8e8 c5d4 f3h1 d5b6 e8h8 c4d3 h1g2 d3c4 g2e4
+Finished game 19 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by fifty moves rule}
+Started game 29 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 24 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 30 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 23 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 31 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 22 (Seer2.8_3639 vs Kestrel-n3): 1-0 {White mates}
+Started game 32 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 25 (Kestrel-n3 vs Stormphrax3_3485): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 33 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 26 (Stormphrax3_3485 vs Kestrel-n3): 0-1 {Black mates}
+Started game 34 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 28 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 35 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 27 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 36 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 29 (Kestrel-n3 vs Stormphrax5_3616): 0-1 {Black mates}
+Started game 37 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 31 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 38 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 30 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 39 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Warning; Bestmove does not match beginning of last PV - move f3g2 from Koivisto9_3631
+Info; info depth 23 seldepth 34 score cp 0 nodes 381631 nps 846188 time 450 hashfull 940 pv f3f2 f5g4 e8g8 g4h5 g8f8 b3b2 f2f3 h5g6 f8f4 b2b3 f3f2 b3b7 f2e3 b7f7 f4f7 g6f7 e3e2 f7e6 e2f3 e6e7 f3f2 e7e6 f2f1 e6d6 f1e2 d6d7
+Position; startpos
+Moves; e2e4 c7c5 g1f3 a7a6 b1c3 b7b5 d2d4 e7e6 c1e3 d8c7 d4c5 f8c5 e3d4 c5d4 d1d4 f7f6 e1c1 g8h6 f1e2 b8c6 d4c5 c7a7 c5a7 a8a7 f3d4 c8b7 d4b3 e8e7 f2f4 b7a8 h1e1 c6d8 d1d4 h6f7 a2a4 d8c6 d4d2 b5a4 c3a4 a6a5 e1d1 d7d6 f4f5 e6f5 e4f5 h8b8 e2f3 e7f8 d2e2 h7h5 f3d5 f7h6 d5e4 b8e8 d1d6 h6f5 d6d2 c6d4 b3d4 a8e4 d4f5 e4f5 e2e8 f8e8 g2g3 f5d7 a4b6 d7c6 b2b3 e8f7 c1b2 g7g5 d2d6 c6f3 b6c4 a7a8 d6d3 f3e2 c4d6 f7e6 d3d2 e2f3 d6c4 a8a6 d2d3 f3d5 c4e3 d5e4 d3d8 a6a8 d8d4 e4f3 e3c4 a8a6 c4d2 f3g2 b2c3 f6f5 c3d3 a6a8 d3e3 g2c6 c2c3 c6d5 d4a4 d5c6 a4c4 c6d5 c4c7 a5a4 b3a4 a8a4 c3c4 d5h1 c7h7 h5h4 g3h4 f5f4 e3d4 a4a2 d2e4 h1e4 d4e4 a2e2 e4d3 e2h2 h7h6 e6e5 h4g5 h2g2 h6a6 g2g3 d3e2 g3g5 a6a5 e5f6 c4c5 g5e5 e2f3 f6f5 f3f2 f5g4 a5a6 e5c5 a6g6 c5g5 g6a6 g5g7 a6a8 g7g6 a8c8 g6a6 c8g8 g4f5 g8e8 a6a2 f2f3 a2a3 f3g2 a3a5 g2f2 f5g4 e8g8 a5g5 g8b8 g5c5 b8g8 g4f5 g8f8 f5e4 f8e8 c5e5 e8a8 e5e7 a8a4 e4f5 a4a8 e7e3 a8f8 f5e4 f8e8 e4d4 e8a8 d4e5 a8a7 e5e4 a7e7 e4d5 e7d7 d5e4 d7c7 e3f3 f2g2 f3b3 c7e7 e4f5 e7e8 b3b2 g2f3 b2b3
+Warning; Bestmove does not match beginning of last PV - move b4b8 from Koivisto9_3631
+Info; info depth 25 seldepth 34 score cp 8 nodes 281444 nps 786156 time 357 hashfull 940 pv b4b7 f5g4 b7g7 g4f5 g7c7 e3d3 c7b7 d3d2 f2f3 f5e6 b7c7 d2d3 f3e2 d3d7 c7c6 d7d6 c6c8 e6d7 c8c2 f4f3 e2f2 d7e6 c2b2 e6d7 b2b7 d7c8 b7b3 d6d2 f2e3 d2e2 e3f3
+Position; startpos
+Moves; e2e4 c7c5 g1f3 a7a6 b1c3 b7b5 d2d4 e7e6 c1e3 d8c7 d4c5 f8c5 e3d4 c5d4 d1d4 f7f6 e1c1 g8h6 f1e2 b8c6 d4c5 c7a7 c5a7 a8a7 f3d4 c8b7 d4b3 e8e7 f2f4 b7a8 h1e1 c6d8 d1d4 h6f7 a2a4 d8c6 d4d2 b5a4 c3a4 a6a5 e1d1 d7d6 f4f5 e6f5 e4f5 h8b8 e2f3 e7f8 d2e2 h7h5 f3d5 f7h6 d5e4 b8e8 d1d6 h6f5 d6d2 c6d4 b3d4 a8e4 d4f5 e4f5 e2e8 f8e8 g2g3 f5d7 a4b6 d7c6 b2b3 e8f7 c1b2 g7g5 d2d6 c6f3 b6c4 a7a8 d6d3 f3e2 c4d6 f7e6 d3d2 e2f3 d6c4 a8a6 d2d3 f3d5 c4e3 d5e4 d3d8 a6a8 d8d4 e4f3 e3c4 a8a6 c4d2 f3g2 b2c3 f6f5 c3d3 a6a8 d3e3 g2c6 c2c3 c6d5 d4a4 d5c6 a4c4 c6d5 c4c7 a5a4 b3a4 a8a4 c3c4 d5h1 c7h7 h5h4 g3h4 f5f4 e3d4 a4a2 d2e4 h1e4 d4e4 a2e2 e4d3 e2h2 h7h6 e6e5 h4g5 h2g2 h6a6 g2g3 d3e2 g3g5 a6a5 e5f6 c4c5 g5e5 e2f3 f6f5 f3f2 f5g4 a5a6 e5c5 a6g6 c5g5 g6a6 g5g7 a6a8 g7g6 a8c8 g6a6 c8g8 g4f5 g8e8 a6a2 f2f3 a2a3 f3g2 a3a5 g2f2 f5g4 e8g8 a5g5 g8b8 g5c5 b8g8 g4f5 g8f8 f5e4 f8e8 c5e5 e8a8 e5e7 a8a4 e4f5 a4a8 e7e3 a8f8 f5e4 f8e8 e4d4 e8a8 d4e5 a8a7 e5e4 a7e7 e4d5 e7d7 d5e4 d7c7 e3f3 f2g2 f3b3 c7e7 e4f5 e7e8 b3b2 g2f3 b2b3 f3g2 b3e3 e8c8 e3g3 g2f2 g3e3 c8b8 f5e4 b8b4 e4f5
+Warning; Bestmove does not match beginning of last PV - move a5a4 from Koivisto9_3631
+Info; info depth 19 seldepth 26 score cp -1 nodes 283967 nps 921970 time 307 hashfull 940 pv a5h5 f8e8 h5b5 e8e3 f3f4 e3e1 b5a5 e1e4 f4f5 e4e8 f5f4 e8f8 f4g3 f8e8 g3f2 e8e5 a5a8 d4d5 f2f1 d5d6 a8d8 d6e7
+Position; startpos
+Moves; e2e4 c7c5 g1f3 a7a6 b1c3 b7b5 d2d4 e7e6 c1e3 d8c7 d4c5 f8c5 e3d4 c5d4 d1d4 f7f6 e1c1 g8h6 f1e2 b8c6 d4c5 c7a7 c5a7 a8a7 f3d4 c8b7 d4b3 e8e7 f2f4 b7a8 h1e1 c6d8 d1d4 h6f7 a2a4 d8c6 d4d2 b5a4 c3a4 a6a5 e1d1 d7d6 f4f5 e6f5 e4f5 h8b8 e2f3 e7f8 d2e2 h7h5 f3d5 f7h6 d5e4 b8e8 d1d6 h6f5 d6d2 c6d4 b3d4 a8e4 d4f5 e4f5 e2e8 f8e8 g2g3 f5d7 a4b6 d7c6 b2b3 e8f7 c1b2 g7g5 d2d6 c6f3 b6c4 a7a8 d6d3 f3e2 c4d6 f7e6 d3d2 e2f3 d6c4 a8a6 d2d3 f3d5 c4e3 d5e4 d3d8 a6a8 d8d4 e4f3 e3c4 a8a6 c4d2 f3g2 b2c3 f6f5 c3d3 a6a8 d3e3 g2c6 c2c3 c6d5 d4a4 d5c6 a4c4 c6d5 c4c7 a5a4 b3a4 a8a4 c3c4 d5h1 c7h7 h5h4 g3h4 f5f4 e3d4 a4a2 d2e4 h1e4 d4e4 a2e2 e4d3 e2h2 h7h6 e6e5 h4g5 h2g2 h6a6 g2g3 d3e2 g3g5 a6a5 e5f6 c4c5 g5e5 e2f3 f6f5 f3f2 f5g4 a5a6 e5c5 a6g6 c5g5 g6a6 g5g7 a6a8 g7g6 a8c8 g6a6 c8g8 g4f5 g8e8 a6a2 f2f3 a2a3 f3g2 a3a5 g2f2 f5g4 e8g8 a5g5 g8b8 g5c5 b8g8 g4f5 g8f8 f5e4 f8e8 c5e5 e8a8 e5e7 a8a4 e4f5 a4a8 e7e3 a8f8 f5e4 f8e8 e4d4 e8a8 d4e5 a8a7 e5e4 a7e7 e4d5 e7d7 d5e4 d7c7 e3f3 f2g2 f3b3 c7e7 e4f5 e7e8 b3b2 g2f3 b2b3 f3g2 b3e3 e8c8 e3g3 g2f2 g3e3 c8b8 f5e4 b8b4 e4f5 b4b8 e3g3 b8f8 f5e4 f8e8 e4d4 e8e6 g3e3 e6c6 e3e7 c6a6 e7f7 f2f3 f7f8 a6a4 d4d5 a4a5 d5d4
+Warning; Bestmove does not match beginning of last PV - move c8a8 from Koivisto9_3631
+Info; info depth 32 seldepth 42 score cp 0 nodes 550641 nps 1105704 time 497 hashfull 960 pv c8b8 b4c3 b8c8 c3d2 c8c5 f6f7 c5c6 f7f8 c6a6 f8f7 a6a5 d2c1 a5a1 c1c2 a1a2 c2b3 a2a6 b3b4 a6a1 b4c4 a1a5 c4b4 a5a8 b4c3 a8c8 c3d2 c8h8 d2c2 h8c8 c2d1 c8c6 f7f8 c6c4 d1d2 c4d4 d2c3 d4d5
+Position; startpos
+Moves; e2e4 c7c5 g1f3 a7a6 b1c3 b7b5 d2d4 e7e6 c1e3 d8c7 d4c5 f8c5 e3d4 c5d4 d1d4 f7f6 e1c1 g8h6 f1e2 b8c6 d4c5 c7a7 c5a7 a8a7 f3d4 c8b7 d4b3 e8e7 f2f4 b7a8 h1e1 c6d8 d1d4 h6f7 a2a4 d8c6 d4d2 b5a4 c3a4 a6a5 e1d1 d7d6 f4f5 e6f5 e4f5 h8b8 e2f3 e7f8 d2e2 h7h5 f3d5 f7h6 d5e4 b8e8 d1d6 h6f5 d6d2 c6d4 b3d4 a8e4 d4f5 e4f5 e2e8 f8e8 g2g3 f5d7 a4b6 d7c6 b2b3 e8f7 c1b2 g7g5 d2d6 c6f3 b6c4 a7a8 d6d3 f3e2 c4d6 f7e6 d3d2 e2f3 d6c4 a8a6 d2d3 f3d5 c4e3 d5e4 d3d8 a6a8 d8d4 e4f3 e3c4 a8a6 c4d2 f3g2 b2c3 f6f5 c3d3 a6a8 d3e3 g2c6 c2c3 c6d5 d4a4 d5c6 a4c4 c6d5 c4c7 a5a4 b3a4 a8a4 c3c4 d5h1 c7h7 h5h4 g3h4 f5f4 e3d4 a4a2 d2e4 h1e4 d4e4 a2e2 e4d3 e2h2 h7h6 e6e5 h4g5 h2g2 h6a6 g2g3 d3e2 g3g5 a6a5 e5f6 c4c5 g5e5 e2f3 f6f5 f3f2 f5g4 a5a6 e5c5 a6g6 c5g5 g6a6 g5g7 a6a8 g7g6 a8c8 g6a6 c8g8 g4f5 g8e8 a6a2 f2f3 a2a3 f3g2 a3a5 g2f2 f5g4 e8g8 a5g5 g8b8 g5c5 b8g8 g4f5 g8f8 f5e4 f8e8 c5e5 e8a8 e5e7 a8a4 e4f5 a4a8 e7e3 a8f8 f5e4 f8e8 e4d4 e8a8 d4e5 a8a7 e5e4 a7e7 e4d5 e7d7 d5e4 d7c7 e3f3 f2g2 f3b3 c7e7 e4f5 e7e8 b3b2 g2f3 b2b3 f3g2 b3e3 e8c8 e3g3 g2f2 g3e3 c8b8 f5e4 b8b4 e4f5 b4b8 e3g3 b8f8 f5e4 f8e8 e4d4 e8e6 g3e3 e6c6 e3e7 c6a6 e7f7 f2f3 f7f8 a6a4 d4d5 a4a5 d5d4 a5a4 d4c3 f3f2 f4f3 a4a7 c3b4 a7c7 f8f6 c7c1 f6f8 c1c2 f8f4 c2b2 b4c4 b2b7 f4f6 b7a7 c4b4 a7a8 f6f7 a8c8 f7f6
+Finished game 34 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 40 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 33 (Kestrel-n3 vs Seer2.8_3639): 0-1 {Black mates}
+Started game 41 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 37 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 42 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 32 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 43 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 38 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 44 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 35 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 45 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 36 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 46 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 43 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 47 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 44 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 48 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 41 (Kestrel-n3 vs Stormphrax5_3616): 0-1 {Black mates}
+Started game 49 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 39 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by fifty moves rule}
+Started game 50 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 42 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 51 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 40 (Clover4.1_3585 vs Kestrel-n3): 1-0 {White mates}
+Started game 52 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 45 (Kestrel-n3 vs Seer2.8_3639): 0-1 {Black mates}
+Started game 53 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 48 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 54 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 50 (Stormphrax3_3485 vs Kestrel-n3): 0-1 {Black mates}
+Started game 55 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 46 (Seer2.8_3639 vs Kestrel-n3): 0-1 {Black mates}
+Started game 56 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 47 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 57 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 51 (Kestrel-n3 vs Clover4.1_3585): 0-1 {Black mates}
+Started game 58 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 49 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 59 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 53 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 60 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 52 (Clover4.1_3585 vs Kestrel-n3): 1-0 {White mates}
+Started game 61 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 54 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 62 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 55 (Kestrel-n3 vs Koivisto9_3631): 1-0 {White mates}
+Started game 63 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Warning; PV continues after fifty-move rule - move h6g7 from Seer2.8_3639
+Info; info depth 28 seldepth 29 score cp -156 nodes 50648 nps 1151090 time 43 tbhits 0 pv e4c2 a7e7 c2b3 g3h2 b3a2 e7e8 a2b1 e8f7 b1d3 f7e7 d3c2 e7e6 c2d3 e6c6 d3e4 c6d7 e4b1 d7d6 b1c2 d6b8 c2e4 b8d8 e4c2 d8c8 c2e4 c8c4 g7h6 c4c7 h6g7 
+Position; startpos
+Moves; d2d4 g8f6 c2c3 g7g6 c1g5 f8g7 b1d2 d7d5 e2e3 e8g8 f1d3 c7c5 g1f3 d8b6 a1b1 b8c6 e1g1 h7h6 g5h4 c5d4 e3d4 f6d7 f1e1 e7e5 c3c4 c6d4 c4d5 d4f3 d2f3 b6d6 d3c2 b7b6 d1d2 f7f5 f3d4 e5d4 e1e6 d6c5 h4e7 c5a5 b2b4 a5a2 d2d1 d7e5 c2b3 a2a6 e6e5 g7e5 b1a1 a6b7 d5d6 g8h7 e7f8 c8d7 a1c1 a8c8 d1d2 c8f8 c1c7 b7c8 c7c8 f8c8 f2f4 e5g7 g1f2 a7a6 d2e2 d7b5 e2e7 c8e8 e7f7 d4d3 d6d7 e8d8 b3e6 d3d2 f7g8 d8g8 e6g8 h7g8 d7d8q g8h7 d8d2 b5c4 h2h4 h6h5 d2d7 a6a5 d7c7 c4b3 b4a5 b6a5 c7a5 b3f7 a5d8 g7c3 d8f8 c3d4 f2g3 f7a2 f8a3 a2f7 a3d6 d4g7 d6d8 f7g8 d8d7 g8b3 g3f2 b3c2 d7f7 c2b1 f2g1 b1c2 g1h1 c2d3 f7e8 d3c2 e8e7 c2d3 e7c7 d3e4 c7d7 e4b1 d7d6 b1c2 d6b4 c2e4 b4b6 e4c2 b6d8 c2b1 h1g1 b1a2 d8d7 a2b1 g1h2 b1e4 d7e6 e4c2 e6b6 c2e4 h2g1 e4c2 b6d8 c2e4 d8e8 e4d3 e8e7 d3c2 e7f7 c2d3 f7c7 d3b1 c7d7 b1e4 d7a7 e4d3 g1h2 d3e4 a7b8 e4c2 h2g3 c2e4 b8a7
+Finished game 56 (Koivisto9_3631 vs Kestrel-n3): 1-0 {White mates}
+Started game 64 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 59 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 65 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 58 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 66 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 61 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 67 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Warning; PV continues after fifty-move rule - move f7d5 from Seer2.8_3639
+Info; info depth 16 seldepth 23 score cp -45 nodes 76993 nps 819074 time 93 tbhits 0 pv g7c3 e1d1 h7g7 d7e7 c3d4 e7b4 d4f6 b4a3 f6d4 a3e7 d4f6 e7a7 g7f8 a7a3 f8g7 d1c2 f7d5 
+Position; startpos
+Moves; d2d4 g8f6 c2c3 g7g6 c1g5 f8g7 b1d2 d7d5 e2e3 e8g8 f1d3 c7c5 g1f3 d8b6 a1b1 b8c6 e1g1 h7h6 g5h4 c5d4 e3d4 f6d7 f1e1 e7e5 c3c4 c6d4 c4d5 d4f3 d2f3 b6d6 d3c2 b7b6 d1d2 f7f5 f3d4 e5d4 e1e6 d6c5 h4e7 c5a5 b2b4 a5a2 d2d1 d7e5 c2b3 a2a6 e6e5 g7e5 b1a1 a6b7 d5d6 g8h7 e7f8 c8d7 a1c1 a8c8 d1d2 c8f8 c1c7 b7c8 c7c8 f8c8 f2f4 e5g7 g1f2 a7a6 d2e2 d7b5 e2e7 c8e8 e7f7 d4d3 d6d7 e8d8 b3e6 d3d2 f7g8 d8g8 e6g8 h7g8 d7d8q g8h7 d8d2 b5c4 h2h4 h6h5 d2d7 a6a5 d7c7 c4b3 b4a5 b6a5 c7a5 b3f7 a5d8 g7c3 d8f8 c3d4 f2g3 f7a2 f8a3 a2f7 a3d6 d4g7 d6d8 f7g8 d8d7 g8b3 g3f2 b3c2 d7f7 c2b1 f2g1 b1c2 g1h1 c2d3 f7e8 d3c2 e8e7 c2d3 e7c7 d3e4 c7d7 e4b1 d7d6 b1c2 d6b4 c2e4 b4b6 e4c2 b6d8 c2b1 h1g1 b1a2 d8d7 a2b1 g1h2 b1e4 d7e6 e4c2 e6b6 c2e4 h2g1 e4c2 b6d8 c2e4 d8e8 e4d3 e8e7 d3c2 e7f7 c2d3 f7c7 d3b1 c7d7 b1e4 d7a7 e4d3 g1h2 d3e4 a7b8 e4c2 h2g3 c2e4 b8a7 e4c2 g3f2 c2e4 g2g3 e4c2 a7a2 c2e4 f2e2 h7h6 a2g8 e4c2 g8e6 h6h7 e6d7 c2e4 d7f7 e4c2 e2d2 c2b1 f7b3 b1e4 d2d1 g7f6 b3e6 f6g7 d1e1 e4b1 e6e7 b1a2 e7d7 h7h6 d7d8 h6h7 d8e7 a2b1 e7f7 h7h6 e1e2 b1e4 e2d2 e4b1 f7a7 b1e4 a7d7 h6h7 d7e6 h7h6 e6g8 e4b1 d2d1 b1e4 g8f7 g7d4 d1d2 d4g7 f7e7 h6h7 e7c7 h7h6 c7d8 h6h7 d8c8 e4b1 c8c7 b1a2 c7e7 a2b1 e7a7 h7h6 a7d7 b1e4 d7c8 h6h7 c8d8 e4b1 d2c1 b1e4 d8d6 g7c3 d6c5 c3g7 c1d2 e4b1 d2e1 b1a2 c5c6 a2f7 c6d7
+Finished game 60 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 68 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 66 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 69 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 65 (Kestrel-n3 vs Stormphrax5_3616): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 70 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 63 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by fifty moves rule}
+Started game 71 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 62 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 72 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 64 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 73 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 67 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by insufficient mating material}
+Started game 74 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Warning; PV continues after fifty-move rule - move g1h2 from Seer2.8_3639
+Info; info depth 3 seldepth 6 score cp 8 nodes 274 nps 30444 time 8 tbhits 0 pv f5c8 f4b8 b3a2 g1h2 g2g1q 
+Position; startpos
+Moves; d2d4 g8f6 c2c3 g7g6 c1g5 f8g7 b1d2 d7d5 e2e3 e8g8 f1d3 c7c5 g1f3 d8b6 a1b1 b8c6 e1g1 h7h6 g5h4 c5d4 e3d4 f6d7 f1e1 e7e5 c3c4 c6d4 c4d5 d4f3 d2f3 b6d6 d3c2 b7b6 d1d2 f7f5 f3d4 e5d4 e1e6 d6c5 h4e7 c5a5 b2b4 a5a2 d2d1 d7e5 c2b3 a2a6 e6e5 g7e5 b1a1 a6b7 d5d6 g8h7 e7f8 c8d7 a1c1 a8c8 d1d2 c8f8 c1c7 b7c8 c7c8 f8c8 f2f4 e5g7 g1f2 a7a6 d2e2 d7b5 e2e7 c8e8 e7f7 d4d3 d6d7 e8d8 b3e6 d3d2 f7g8 d8g8 e6g8 h7g8 d7d8q g8h7 d8d2 b5c4 h2h4 h6h5 d2d7 a6a5 d7c7 c4b3 b4a5 b6a5 c7a5 b3f7 a5d8 g7c3 d8f8 c3d4 f2g3 f7a2 f8a3 a2f7 a3d6 d4g7 d6d8 f7g8 d8d7 g8b3 g3f2 b3c2 d7f7 c2b1 f2g1 b1c2 g1h1 c2d3 f7e8 d3c2 e8e7 c2d3 e7c7 d3e4 c7d7 e4b1 d7d6 b1c2 d6b4 c2e4 b4b6 e4c2 b6d8 c2b1 h1g1 b1a2 d8d7 a2b1 g1h2 b1e4 d7e6 e4c2 e6b6 c2e4 h2g1 e4c2 b6d8 c2e4 d8e8 e4d3 e8e7 d3c2 e7f7 c2d3 f7c7 d3b1 c7d7 b1e4 d7a7 e4d3 g1h2 d3e4 a7b8 e4c2 h2g3 c2e4 b8a7 e4c2 g3f2 c2e4 g2g3 e4c2 a7a2 c2e4 f2e2 h7h6 a2g8 e4c2 g8e6 h6h7 e6d7 c2e4 d7f7 e4c2 e2d2 c2b1 f7b3 b1e4 d2d1 g7f6 b3e6 f6g7 d1e1 e4b1 e6e7 b1a2 e7d7 h7h6 d7d8 h6h7 d8e7 a2b1 e7f7 h7h6 e1e2 b1e4 e2d2 e4b1 f7a7 b1e4 a7d7 h6h7 d7e6 h7h6 e6g8 e4b1 d2d1 b1e4 g8f7 g7d4 d1d2 d4g7 f7e7 h6h7 e7c7 h7h6 c7d8 h6h7 d8c8 e4b1 c8c7 b1a2 c7e7 a2b1 e7a7 h7h6 a7d7 b1e4 d7c8 h6h7 c8d8 e4b1 d2c1 b1e4 d8d6 g7c3 d6c5 c3g7 c1d2 e4b1 d2e1 b1a2 c5c6 a2f7 c6d7 g7c3 e1d1 h7g7 d1e2 c3f6 e2f2 f6b2 g3g4 f5g4 f2g3 b2c3 d7e7 c3f6 e7c7 f6d4 f4f5 d4f6 g3f4 f6h4 c7b7 h4f6 b7d7 f6h4 f4e4 h4f6 d7c7 g7g8 f5g6 f7g6 e4f4 g8f8 c7b7 f8g8 b7b8 g8g7 f4g3 g6f5 b8c7 g7g6 c7f4 h5h4 g3h2 f6g5 f4e5 g5f6 e5d5 g6g5 h2g2 g5g6 d5c6 g6f7 g2h1 f7g6 c6d5 g6g5 h1g1 g5g6 d5g8 g6h5 g1f2 f6d4 f2e2 d4f6 g8f7 h5g5 e2e3 f5g6 f7d5 g6f5 d5g8 f5g6 e3e2 g5f5 g8d5 f5f4 d5d2 f4f5 d2c2 f5g5 c2c1 g5f5 c1c5 f5f4 c5e3 f4f5 e2f1 g6f7 e3d3 f5e5 d3c3 e5f5 c3c2 f5g5 c2c5 g5g6 c5c8 g6g5 c8d7 f7g6 d7d2 g5f5 d2d3 f5g5 d3e3 g5f5 e3c5 f6e5 c5f8 f5g5 f8d8 e5f6 d8g8 f6c3 f1e2 c3f6 e2e3 f6e7 g8b3 g6f5 e3f2 e7f6 b3e3 g5h5 e3e8 h5g5 f2g1 g5f4 e8b8 f4g5 b8b3 f6d4 g1f1 d4f6 b3d5 g5g6 d5d2 g4g3 d2f4 f5h3 f1g1 g6g7 f4e4 g7h6 e4d5 h6g6 g1h1 g6h6 d5d3 h6g7 d3d6 f6g5 d6c7 g7g6 c7c2 g6g7 c2e4 g5f6 e4e8 g7h6 e8f8 h6g5 f8d6 h3f5 d6d2 g5g6 d2e1 f5h3 e1b4 g6h5 b4b1 h5h6 b1b6 h6g5 b6c5 g5h6 c5c6 h6g7 c6b7 g7f8 b7c7 f8g8 c7c4 g8g7 h1g1 g7f8 c4d5 f8g7 d5b7 g7g6 b7b6 g6g5 b6e3 g5g6 e3d2 g6g7 d2d6 g7g6 d6b4 f6g5 b4d4 g6h6 d4h8 h6g6 h8g8 g6h6 g8f8 h6g6 f8e8 g6g7 e8e1 g5f6 e1b4 g7h6 b4a4 f6g5 a4b3 h6g6 b3b1 g6f7 b1h7 f7f8 h7a7 g5f6 a7c5 f8g7 g1h1 g7g6 h1g1 f6g5 c5e5 g5f6 e5d6 h3f5 d6d5 h4h3 g1f1 g6g7 d5d6 g3g2 f1g1 g7f7 d6f4 f7e6 f4c4 e6d6 c4b4 d6d5 b4b5 d5e4 b5c6 e4e5 c6a6 f6g5 a6a5 e5e4 a5a8 e4e3 a8d5 e3e2 d5b5 e2d2 b5b2 d2d1 b2e5 g5d2 g1f2 d2g5 e5d5 g5d2 d5b3 d1c1 f2g1 d2g5 b3c3 c1d1 c3d4 g5d2 d4e5 d1c1 g1f2 f5c8 e5a1 c1c2 a1a4 c2c1 a4a3 c1c2 a3a2 c2c1 a2c4 c1b2 c4b5 b2c1 b5c5 c1b1 f2g1 b1b2 c5b5 b2c1 b5d3 c8e6 d3a3 c1c2 a3a4 c2c3 a4e4 e6c8 e4e2 c8b7 e2e7 c3d4 e7g7 d4c5 g7e7 c5d4 e7f6 d4d3 f6g6 b7e4 g6a6 d3d4 a6a4 d4e3 a4d1 d2c3 d1b3 e3d2 b3c4 e4d3 c4f4 d2c2 f4f2 c2b3 f2e3 d3f5 e3f4
+Finished game 57 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by fifty moves rule}
+Started game 75 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Warning; Bestmove does not match beginning of last PV - move b8c8 from Koivisto9_3631
+Info; info depth 21 seldepth 23 score cp 5 nodes 268186 nps 820140 time 326 hashfull 960 pv g5g4 f3f1 g4g3 a5a4 b8b6 f1h1 g3f3 h1h2 b6a6 a4b5 a6a7 b5c4 f3g3
+Position; startpos
+Moves; c2c4 f7f5 g2g3 g8f6 f1g2 g7g6 b2b4 e7e5 c1b2 d7d6 e2e3 f8g7 g1e2 e8g8 e1g1 e5e4 d2d3 a7a5 a2a3 d8e7 b1d2 c7c6 d3e4 f5e4 a1b1 a5b4 b2f6 g7f6 a3b4 c8f5 d1c2 f8e8 h2h3 h7h5 b4b5 b8d7 b5c6 b7c6 b1b7 e8b8 f1b1 b8b7 b1b7 e7e5 g2e4 d7c5 e4f5 e5f5 c2f5 g6f5 b7b1 a8a2 b1d1 f6e5 g1f1 g8f7 h3h4 f7e7 e2d4 e5d4 e3d4 c5d3 f1e2 d3b4 e2f3 a2c2 d2f1 c2c4 f1e3 c4c3 d1b1 b4c2 f3f4 c2d4 e3f5 d4f5 f4f5 d6d5 b1d1 c3f3 f5g6 f3f2 g6h5 f2f5 h5g4 f5f8 h4h5 f8d8 d1c1 d5d4 g4f4 d4d3 f4e3 c6c5 e3d2 d8d5 g3g4 e7f6 c1c4 f6g5 c4e4 d5d6 e4a4 d6d7 a4a6 c5c4 a6g6 g5f4 g6c6 f4g4 h5h6 g4g5 c6c5 g5h6 c5c4 h6g5 c4c8 d7d4 c8g8 g5f5 g8h8 f5g4 h8f8 d4d6 f8f1 d6d5 f1c1 g4f5 c1c6 f5g5 c6a6 d5d8 a6a5 g5g6 a5a3 d8h8 a3a6 g6f7 a6a4 f7f6 a4e4 h8h2 d2d3 f6f5 e4e3 h2h7 d3d2 f5g4 e3e5 g4f4 e5c5 h7h3 c5b5 f4e4 d2e2 e4d4 b5f5 h3h7 e2d2 h7h2 d2c1 d4e4 f5a5 h2h1 c1d2 e4d4 a5g5 h1h2 d2d1 h2h7 d1e2 d4c3 g5g4 h7d7 g4h4 d7d2 e2e3 d2d3 e3f4 c3d4 h4h8 d4c5 h8c8 c5b5 c8c1 d3h3 f4g4 h3h6 g4f5 h6h4 f5g6 h4h3 g6f6 h3e3 f6g7 e3e7 g7g6 e7e6 g6h5 e6e4 h5g5 b5b4 g5f6 e4e3 f6f5 b4b5 f5g5 e3e8 g5h6 b5b4 h6g6 e8e2 g6g7 e2e7 g7g6 e7e8 g6f7 e8e3 f7f8 e3h3 f8g7 h3f3 g7g6 b4a4 c1b1 a4a5 b1b8 a5a6 g6g5 a6a5
+Finished game 69 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 76 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 68 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 77 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 70 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 78 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 71 (Kestrel-n3 vs Viridithas14_3653): 1-0 {White mates}
+Started game 79 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 73 (Kestrel-n3 vs Stormphrax3_3485): 0-1 {Black mates}
+Started game 80 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 72 (Viridithas14_3653 vs Kestrel-n3): 0-1 {Black mates}
+Started game 81 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 75 (Kestrel-n3 vs Clover4.1_3585): 0-1 {Black mates}
+Started game 82 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 74 (Stormphrax3_3485 vs Kestrel-n3): 0-1 {Black mates}
+Started game 83 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 79 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 84 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 78 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 85 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 77 (Kestrel-n3 vs Stormphrax5_3616): 0-1 {Black mates}
+Started game 86 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 80 (Koivisto9_3631 vs Kestrel-n3): 1-0 {White mates}
+Started game 87 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 81 (Kestrel-n3 vs Seer2.8_3639): 1-0 {White mates}
+Started game 88 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 76 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 89 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 82 (Seer2.8_3639 vs Kestrel-n3): 1-0 {White mates}
+Started game 90 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 84 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 91 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 86 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 92 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Warning; Bestmove does not match beginning of last PV - move d6a6 from Clover4.1_3585
+Info; info multipv 1 score cp -591 depth 14 seldepth 25 nodes 268813 qsNodes 79859 nps 946524 time 284 tbhits 0 hashfull 41 pv a7a5 c1c8 a5a4 g3g4 f7g6 h2h4 d6b6 c8a8 b6b3 f3f4 a4a3 h4h5 g6h7 g1g2 f6e4 f4f7 
+Position; startpos
+Moves; d2d4 g8f6 c2c4 g7g6 b1c3 f8g7 g1f3 e8g8 g2g3 c7c6 e2e4 d7d5 c4d5 c6d5 e4e5 f6e4 f1g2 e4c3 b2c3 d8c7 c1d2 b8c6 e1g1 c6a5 f1e1 c8f5 f3h4 f5e6 g2f1 a5c4 d2c1 a8c8 h4g2 c4b6 a2a4 c7c3 c1g5 b6c4 a1b1 c8c7 g2f4 h7h6 f4e6 f7e6 g5e3 b7b6 b1b3 c3a5 f1d3 a5a4 d3g6 g8h8 e3g5 h8g8 d1g4 c7c6 g5h6 g7h6 g6c2 h6g7 g4g6 f8f5 b3b6 a4c2 b6b8 f5f8 b8f8 g8f8 g6c2 c4e5 c2e2 e5d7 e2b5 c6d6 b5d3 d7f6 e1c1 f8f7 d3f3
+Finished game 87 (Kestrel-n3 vs Clover4.1_3585): 1-0 {White mates}
+Started game 93 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 83 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by insufficient mating material}
+Started game 94 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 85 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 95 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 91 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 96 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 89 (Kestrel-n3 vs Stormphrax5_3616): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 97 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 88 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 98 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 90 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 99 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 93 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by fifty moves rule}
+Started game 100 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Warning; PV continues after threefold repetition - move f7f6 from Stormphrax3_3485
+Info; info depth 12 seldepth 28 time 100 nodes 55151 nps 548457 score cp 397 wdl 1000 0 0 hashfull 691 pv g8g7 b4c5 a2a1 d1a1 f6a1 g1h2 a1e5 h2g1 c8e7 g2g4 e5a1 g1h2 a1e5 h2g1 e5a1 g1h2 a1e5 h2g1 f7f6 e2d4 e6f7 c5c7
+Position; startpos
+Moves; d2d4 g8f6 c2c3 g7g6 c1g5 f8g7 b1d2 d7d5 e2e3 e8g8 f1d3 c7c5 g1f3 d8b6 a1b1 b8c6 e1g1 h7h6 g5h4 c5d4 e3d4 f6d7 f1e1 e7e5 c3c4 c6b4 d3f1 e5e4 a2a3 b4a6 b2b4 g6g5 b4b5 a6b8 c4c5 b6d8 h4g3 e4f3 d1f3 d7f6 a3a4 f8e8 f3c3 c8f5 e1e8 f6e8 b1c1 a7a6 h2h3 a6b5 a4b5 f5e6 f1d3 b8d7 c5c6 b7c6 b5c6 d7b6 c3c5 b6c8 c6c7 d8e7 c5b5 g7d4 d2f3 d4b6 b5c6 a8a7 g3e5 e8d6 c1b1 b6c7 e5d4 a7b7 b1e1 c7a5 e1a1 b7c7 c6a8 a5c3 a1d1 c3d4 f3d4 e7f6 d4e2 c7a7 a8b8 a7a2 b8b4
+Finished game 94 (Seer2.8_3639 vs Kestrel-n3): 1-0 {White mates}
+Started game 101 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 96 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 102 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 92 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 103 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 97 (Kestrel-n3 vs Stormphrax3_3485): 0-1 {Black mates}
+Started game 104 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 99 (Kestrel-n3 vs Clover4.1_3585): 1-0 {White mates}
+Started game 105 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 95 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by fifty moves rule}
+Started game 106 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 98 (Stormphrax3_3485 vs Kestrel-n3): 1-0 {White mates}
+Started game 107 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 101 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 108 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 100 (Clover4.1_3585 vs Kestrel-n3): 0-1 {Black mates}
+--------------------------------------------------
+Rank Name                             Elo        +/-       nElo        +/-      Games      Score       Draw           Ptnml(0-2)
+   1 Stormphrax5_3616              136.97     170.49     169.08     170.24         16      68.8%      37.5%      [0, 1, 3, 1, 3]
+   2 Viridithas14_3653              88.74     136.27     122.84     170.24         16      62.5%      12.5%      [1, 0, 1, 6, 0]
+   3 Koivisto9_3631                 65.92      61.09     190.30     170.24         16      59.4%      62.5%      [0, 0, 5, 3, 0]
+   4 Seer2.8_3639                   65.92      61.09     190.30     170.24         16      59.4%      62.5%      [0, 0, 5, 3, 0]
+   5 Clover4.1_3585                 19.32     144.04      22.81     160.50         18      52.8%      22.2%      [1, 2, 2, 3, 1]
+   6 Kestrel-n3                    -41.89      50.73     -57.20      68.10        100      44.0%      36.0%    [5, 16, 18, 8, 3]
+   7 Stormphrax3_3485              -99.11     139.87    -128.07     160.50         18      36.1%      22.2%      [1, 5, 2, 0, 1]
+--------------------------------------------------
+Started game 109 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 102 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 110 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 103 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by insufficient mating material}
+Started game 111 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 104 (Koivisto9_3631 vs Kestrel-n3): 0-1 {Black mates}
+Started game 112 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 106 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 113 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 105 (Kestrel-n3 vs Seer2.8_3639): 1-0 {White mates}
+Started game 114 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 109 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 115 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 112 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 116 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 107 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by fifty moves rule}
+Started game 117 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 110 (Stormphrax3_3485 vs Kestrel-n3): 1-0 {White mates}
+Started game 118 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 108 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 119 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 111 (Kestrel-n3 vs Clover4.1_3585): 0-1 {Black mates}
+Started game 120 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 113 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 121 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 116 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 122 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 119 (Kestrel-n3 vs Viridithas14_3653): 1-0 {White mates}
+Started game 123 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 114 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 124 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Warning; Bestmove does not match beginning of last PV - move a8b8 from Koivisto9_3631
+Info; info depth 21 seldepth 31 score cp 4 nodes 356407 nps 858812 time 414 hashfull 940 pv d6c7 d2e3 c7b6 e3f4 a8d8 f4e5 d8e8 e5f4 e8d8
+Position; startpos
+Moves; g1f3 g8f6 g2g3 b7b6 f1g2 c8b7 e1g1 c7c5 d2d3 g7g6 e2e4 d7d6 b1c3 f8g7 e4e5 d6e5 f3e5 d8c8 f1e1 b7g2 g1g2 c8b7 d1f3 b7f3 g2f3 f6d7 e5d7 e8d7 c3b5 h8d8 f3e2 a7a6 b5c3 b8c6 c1e3 d7e8 a1b1 a8c8 c3e4 c6b4 e2d2 h7h6 a2a3 b4c6 d2d1 c6d4 e4d2 d8d5 e3d4 d5d4 e1e3 c8d8 d1e2 b6b5 c2c3 d4d5 h2h4 h6h5 f2f4 e8f8 d2f3 a6a5 f3e5 a5a4 e5c6 d8d7 c6e5 g7e5 f4e5 d7c7 b1f1 e7e6 e2d2 c7d7 f1f4 d7b7 d2c2 d5d8 e3f3 f8g7 c2d2 d8d5 f3e3 d5d7 e3e1 d7d8 e1f1 d8d5 f4e4 g7h6 f1f6 b7d7 f6f3 h6h7 e4e3 h7g8 e3e4 d7a7 d2c2 g8g7 c2d2 a7c7 e4e3 d5d7 e3e4 c7b7 e4f4 b7b8 d2c2 d7c7 f4e4 c7b7 e4f4 b7d7 f3e3 b8h8 e3f3 d7a7 f3f1 h8d8 f4e4 a7d7 f1f3 g7g8 c3c4 b5b4 a3b4 c5b4 c4c5 d7d5 c5c6 d5c5 c2b1 d8c8 e4b4 c8c6 b4a4 c5e5 a4a7 f7f5 f3f4 e5c5 f4a4 c6c7 a7c7 c5c7 b2b4 c7b7 b1c2 g8f7 c2c3 e6e5 d3d4 b7c7 c3d2 e5e4 b4b5 f7e6 a4b4 e6d6 b4b3 d6d5 b3b4 c7b7 d2e3 b7a7 e3f4 a7c7 f4e3 c7c3 e3d2 c3a3 d2c2 a3a8 c2d2 d5d6 b4b3
+Finished game 118 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 125 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 115 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 126 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 117 (Kestrel-n3 vs Seer2.8_3639): 0-1 {Black mates}
+Started game 127 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 120 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 128 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 121 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 129 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 122 (Stormphrax3_3485 vs Kestrel-n3): 1-0 {White mates}
+Started game 130 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Warning; PV continues after threefold repetition - move e3f4 from Stormphrax5_3616
+Info; info depth 15 seldepth 25 time 395 nodes 176784 nps 447155 score cp 20 wdl 62 921 17 hashfull 12 pv f1e1 a7a5 e1e2 h5f5 e2e1 f5h5 e3f4 h5d5 f4d2 d5f5 d2e3 f5h5 e3f4 h5d5
+Position; startpos
+Moves; e2e4 d7d5 e4d5 d8d5 b1c3 d5a5 d2d4 c7c6 g1f3 c8f5 f1c4 e7e6 f3h4 f5g6 h4g6 h7g6 d1e2 g8f6 c1d2 a5h5 e2e3 b8d7 c4e2 h5f5 e2d3 f5h5 h2h4 e8c8 d3e2 h5f5 e1c1 d7b6 g2g3 f8b4 h1f1 f6g4 e2g4 f5g4 d2e1 b6c4 e3e4 g4e4 c3e4 b4e7 b2b3 c4d6 e4d6 e7d6 c2c3 h8h5 e1d2 d6e7 c1c2 d8h8 a2a4 e7f6 d2e3 h8d8
+Finished game 123 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 131 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 126 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 132 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 127 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 133 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 124 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 134 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 125 (Kestrel-n3 vs Stormphrax5_3616): 1/2-1/2 {Draw by insufficient mating material}
+Started game 135 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 128 (Koivisto9_3631 vs Kestrel-n3): 1-0 {White mates}
+Started game 136 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 129 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 137 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 130 (Seer2.8_3639 vs Kestrel-n3): 1-0 {White mates}
+Started game 138 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 131 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 139 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 132 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 140 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 134 (Stormphrax3_3485 vs Kestrel-n3): 1-0 {White mates}
+Started game 141 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 133 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 142 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 136 (Clover4.1_3585 vs Kestrel-n3): 1-0 {White mates}
+Started game 143 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 135 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by insufficient mating material}
+Started game 144 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 137 (Kestrel-n3 vs Stormphrax5_3616): 0-1 {Black mates}
+Started game 145 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 139 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 146 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 138 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 147 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 140 (Koivisto9_3631 vs Kestrel-n3): 1-0 {White mates}
+Started game 148 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 144 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 149 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 141 (Kestrel-n3 vs Seer2.8_3639): 0-1 {Black mates}
+Started game 150 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 142 (Seer2.8_3639 vs Kestrel-n3): 1-0 {White mates}
+Started game 151 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 143 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 152 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 146 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 153 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 147 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 154 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 145 (Kestrel-n3 vs Stormphrax3_3485): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 155 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 149 (Kestrel-n3 vs Stormphrax5_3616): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 156 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 151 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 157 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 153 (Kestrel-n3 vs Seer2.8_3639): 0-1 {Black mates}
+Started game 158 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 150 (Stormphrax5_3616 vs Kestrel-n3): 0-1 {Black mates}
+Started game 159 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 148 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 160 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 155 (Kestrel-n3 vs Viridithas14_3653): 1-0 {White mates}
+Started game 161 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 154 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 162 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 156 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 163 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 152 (Koivisto9_3631 vs Kestrel-n3): 1-0 {White mates}
+Started game 164 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 158 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 165 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Warning; PV continues after threefold repetition - move g6h6 from Stormphrax3_3485
+Info; info depth 6 seldepth 10 time 0 nodes 568 nps 655283 score cp 0 wdl 15 970 15 hashfull 794 pv f7g7 h6g6 g7f7 g6h6 f7g7 h6g6 g7f7 g6h6
+Position; startpos
+Moves; c2c4 g8f6 b1c3 c7c5 g2g3 g7g6 f1g2 f8g7 e2e3 b8c6 g1e2 d7d6 b2b3 c8d7 c1b2 e8g8 e1g1 d8c8 d2d4 c5d4 e3d4 d7h3 d4d5 h3g2 g1g2 c6e5 f1e1 f8e8 e2d4 a7a6 a2a4 e5d7 a4a5 c8c7 f2f4 d7c5 f4f5 a8c8 a1a2 g7h8 g3g4 h8g7 b2a1 f6d7 c3e4 d7e5 h2h4 c7d8 g4g5 c5e4 e1e4 c8c5 a1c3 d8c8 f5g6 h7g6 c3b4 c5c7 a2f2 c8d8 d1e2 e7e6 d5e6 f7e6 b4c3 c7e7 e4f4 e5d7 f4g4 e8f8 f2f8 d7f8 e2d3 e7f7 c3b4 d8d7 d4f3 e6e5 g2g3 d7f5 d3e4 f7d7 e4d5 f8e6 b4d2 d7f7 d2e3 e6f4 e3f4 e5f4 g3h3 f5d5 c4d5 f7f5 b3b4 g7c3 g4g2 f5d5 g2c2 c3b4 c2c8 g8f7 c8c7 f7e6 h3g4 b4a5 c7g7 a5c3 g7g6 e6f7 h4h5 b7b5 g6h6
+Finished game 157 (Kestrel-n3 vs Stormphrax3_3485): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 166 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 161 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 167 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Warning; Bestmove does not match beginning of last PV - move g6f5 from Clover4.1_3585
+Info; info multipv 1 score cp -1889 depth 10 seldepth 15 nodes 183791 qsNodes 28599 nps 1004322 time 183 tbhits 0 hashfull 14 pv d1f1 a8g8 g6h5 f7f8q f1f4 g8h8 h5g4 f8g7 g4f3 g7c3 f3e4 c3c4 e4f3 h8f8 f4f8 e7f8 
+Position; startpos
+Moves; c2c4 g8f6 b1c3 c7c5 g2g3 b8c6 f1g2 d7d6 g1f3 e7e5 e1g1 g7g6 a2a3 f8g7 b2b4 e8g8 d2d3 c5b4 a3b4 c6b4 c1a3 b4c6 f3d2 f6e8 d1b3 c6d4 b3a2 a8b8 e2e3 d4c6 f1b1 c8e6 a2b3 c6a5 b3a4 e6d7 a4c2 d7e6 d2e4 a7a6 h2h4 b7b6 a3b4 h7h6 e4d2 f7f5 b4a5 b6a5 b1b8 d8b8 a1a5 e8c7 a5a1 e6f7 a1b1 b8d8 b1b7 c7e6 g2d5 e6c5 b7a7 f7d5 c3d5 d8b8 a7e7 a6a5 h4h5 a5a4 h5g6 a4a3 d3d4 c5e4 d2f3 e4f6 d4e5 f6d5 c4d5 d6e5 c2c4 b8d6 e7e6 d6b8 d5d6 g8h8 f3e5 g7e5 e6e5 b8d6 e5e6 d6d7 c4f4 a3a2 f4h6 h8g8 e6a6 d7g7 h6g7 g8g7 a6a2 g7g6 g1g2 f8b8 a2a6 g6f7 a6a4 f7f6 g2f3 f6g5 g3g4 f5g4 a4g4 g5f6 g4a4 f6e7 e3e4 b8b6 e4e5 b6b2 a4a6 b2b4 f3e3 b4h4 f2f4 e7f7 a6a7 f7g8 e3e4 g8f8 e5e6 h4h1 e4e5 f8g8 f4f5 h1d1 a7a8 g8g7 f5f6 g7g6 f6f7 d1e1 e5d6 e1d1 d6e7
+Finished game 159 (Kestrel-n3 vs Clover4.1_3585): 1-0 {White mates}
+Started game 168 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 165 (Kestrel-n3 vs Seer2.8_3639): 1-0 {White mates}
+Started game 169 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 162 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 170 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 164 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 171 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 163 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by fifty moves rule}
+Started game 172 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 166 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 173 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 168 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 174 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 160 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 175 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Warning; PV continues after threefold repetition - move f6f5 from Stormphrax3_3485
+Info; info depth 21 seldepth 37 time 608 nodes 377796 nps 621338 score cp 1 wdl 46 909 45 hashfull 451 pv c8e8 a1a3 c6c5 a3g3 g7h7 d6f6 e8f8 d4f5 d7f5 f6f5 h7h8 f5f6 h8h7 g1h2 a7a5 f6f5 h7h8 f5f6 h8h7 f6f5 h7h8 f5f6 h8h7 f6f5
+Position; startpos
+Moves; e2e4 e7e5 f1c4 g8f6 d2d3 c7c6 g1f3 f8e7 c4b3 e8g8 e1g1 d7d6 b1d2 b8d7 c2c3 d6d5 f1e1 d8c7 d3d4 e5d4 e4d5 d7c5 f3d4 c5b3 a2b3 f6d5 d2e4 c8d7 b3b4 f8e8 c1d2 e7f8 d1f3 h7h6 h2h3 b7b6 c3c4 d5b4 d2f4 c7c8 f3g3 g8h8 f4h6 g7h6 e4d6 f8d6 g3d6 h8g7 e1e8
+Finished game 167 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 176 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 169 (Kestrel-n3 vs Stormphrax3_3485): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 177 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 170 (Stormphrax3_3485 vs Kestrel-n3): 0-1 {Black mates}
+Started game 178 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 171 (Kestrel-n3 vs Clover4.1_3585): 0-1 {Black mates}
+Started game 179 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 172 (Clover4.1_3585 vs Kestrel-n3): 1-0 {White mates}
+Started game 180 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 176 (Koivisto9_3631 vs Kestrel-n3): 1-0 {White mates}
+Started game 181 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 175 (Kestrel-n3 vs Koivisto9_3631): 1-0 {White mates}
+Started game 182 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 174 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 183 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 173 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 184 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 177 (Kestrel-n3 vs Seer2.8_3639): 0-1 {Black mates}
+Started game 185 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 178 (Seer2.8_3639 vs Kestrel-n3): 1-0 {White mates}
+Started game 186 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 181 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 187 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 180 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 188 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 179 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 189 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 182 (Stormphrax3_3485 vs Kestrel-n3): 1-0 {White mates}
+Started game 190 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Warning; Bestmove does not match beginning of last PV - move e4e3 from Koivisto9_3631
+Info; info depth 29 seldepth 60 score cp -6 nodes 1430153 nps 929878 time 1537 hashfull 860 pv e4d3 h3g2 d3e4
+Position; startpos
+Moves; c2c4 f7f5 g2g3 g8f6 f1g2 g7g6 b2b4 e7e5 c1b2 d7d6 e2e3 f8g7 g1e2 e8g8 e1g1 e5e4 d2d3 a7a5 d3e4 f5e4 b4a5 b8d7 b2c3 d8e7 b1d2 c7c6 d1c2 d7c5 e2d4 c8f5 d4f5 g6f5 d2b3 f6d7 c3d4 h7h5 f2f3 d7e5 f3e4 c5e4 d4e5 g7e5 b3d4 e5d4 e3d4 h5h4 f1f4 e7g7 g1h1 h4g3 g2e4 f5e4 c2e4 f8f4 e4f4 g3h2 a1e1 g7g6 f4h4 a8f8 h4h2 g6f5 h2g2 g8h7 e1e7 f8f7 e7f7 f5f7 g2h2 h7g7 h2d6 f7c4 d6e7 g7h6 e7b7 c4f1 h1h2 f1f2 h2h3 f2f3 h3h2 f3e2 h2h3 e2e3 h3g4 e3e4 g4g3 e4e3 g3g2 e3e4 g2h3
+Warning; Bestmove does not match beginning of last PV - move f8e7 from Clover4.1_3585
+Info; info multipv 1 score cp -1051 depth 18 seldepth 26 nodes 219865 qsNodes 13459 nps 1653120 time 133 tbhits 0 hashfull 12 pv f8g7 d3c2 h6h5 f4f5 g7h6 c2b1 h6g7 b1a2 g7h7 f5f6 h7h6 f2f4 h6h7 f6g5 h7h8 f4f5 h8g7 f5f6 g7h7 a2c4 h7h8 f6f7 h8h7 f7f8r h7g7 
+Position; startpos
+Moves; e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 f1d3 c7c5 d4c5 f8c5 g1f3 g8f6 e1g1 e8g8 c1g5 h7h6 g5h4 b8c6 b1c3 f8e8 h4f6 d8f6 c3d5 f6d6 d5c3 d6c7 h2h3 c8e6 d1d2 a8d8 a1e1 a7a6 e1e2 e8e7 f1e1 g8f8 c3e4 c5b6 a2a3 c6d4 f3d4 b6d4 e4c3 d4f6 e2e4 c7c6 h3h4 e7d7 e4f4 f6d4 c3e2 d4e5 f4f3 d7e7 e2f4 e6f5 e1e3 c6c5 f4d5 c5d5 f3f5 d5d6 b2b4 b7b5 g2g3 e5d4 e3f3 d6c7 h4h5 d4b2 g1g2 b2e5 f3e3 e5b2 d2e2 b2a3 c2c3 a3c1 e3e7 c7e7 e2f3 c1g5 d3e4 d8d7 e4b1 g5f6 b1c2 e7d6 c2e4 d7c7 f5d5 d6e7 f3f5 e7e6 f5h7 f8e7 d5d2 f6c3 d2d3 e6e5 e4f3 c3d4 d3d2 e7f6 h7g8 e5d6 g8a8 c7e7 f3g4 f6g5 a8c8 d6d5 g4f3 d5d7 c8b8 d7c7 b8c7 e7c7 d2d4 g5f6 d4d6 f6e5 d6a6 c7c4 f3c6 c4b4 c6e8 b4a4 a6a4 b5a4 e8a4 e5f5 a4b3 f5f6 b3d5 g7g6 g2h3 f6g7 d5e4 g7h7 h3h4 h7g7 h4g4 g7f6 g4f4 g6h5 e4f5 f6e7 f4e5 f7f6 e5f4 h5h4 g3h4 e7f8 f5d3
+Finished game 184 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 191 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Warning; Bestmove does not match beginning of last PV - move f3f2 from Koivisto9_3631
+Info; info depth 19 seldepth 45 score cp -1 nodes 490881 nps 964402 time 508 hashfull 880 pv f3h5 h2g3 h5e5 g3f2 e5f5 f2e2 f5h5 e2f1 h5h3 f1e1 h3c3 e1f2 c3d2 f2f3 d2d3 f3f4 d3d2 f4e5 d2a5 e5d6 a5a2 b7c6 h6g5 d6c7 a2a7 c7c8 a7e3 c8b8 e3b3 c6b7 b3g8
+Position; startpos
+Moves; c2c4 f7f5 g2g3 g8f6 f1g2 g7g6 b2b4 e7e5 c1b2 d7d6 e2e3 f8g7 g1e2 e8g8 e1g1 e5e4 d2d3 a7a5 d3e4 f5e4 b4a5 b8d7 b2c3 d8e7 b1d2 c7c6 d1c2 d7c5 e2d4 c8f5 d4f5 g6f5 d2b3 f6d7 c3d4 h7h5 f2f3 d7e5 f3e4 c5e4 d4e5 g7e5 b3d4 e5d4 e3d4 h5h4 f1f4 e7g7 g1h1 h4g3 g2e4 f5e4 c2e4 f8f4 e4f4 g3h2 a1e1 g7g6 f4h4 a8f8 h4h2 g6f5 h2g2 g8h7 e1e7 f8f7 e7f7 f5f7 g2h2 h7g7 h2d6 f7c4 d6e7 g7h6 e7b7 c4f1 h1h2 f1f2 h2h3 f2f3 h3h2 f3e2 h2h3 e2e3 h3g4 e3e4 g4g3 e4e3 g3g2 e3e4 g2h3 e4e3 h3g2 e3e2 g2g1 e2e1 g1h2 e1d2 h2g1 d2d4 g1h2 d4f2 h2h1 f2f3 h1h2
+Finished game 183 (Kestrel-n3 vs Clover4.1_3585): 1-0 {White mates}
+Started game 192 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Warning; Bestmove does not match beginning of last PV - move e5e4 from Koivisto9_3631
+Info; info depth 18 seldepth 40 score cp 1 nodes 348760 nps 1028790 time 338 hashfull 890 pv e5e6 g4g3 e6g8 g3f2 g8a2 f2g3 a2a5 b7c6 h6g5 c6c1 g5g6 c1c2 g6g7 c2g2 a5e5 g3h3 g7f6 g2f3 f6g6 f3g3 e5g3 h3g3 g6f6 g3g2 f6e7 g2f1 e7d6 f1e2 d6d7
+Position; startpos
+Moves; c2c4 f7f5 g2g3 g8f6 f1g2 g7g6 b2b4 e7e5 c1b2 d7d6 e2e3 f8g7 g1e2 e8g8 e1g1 e5e4 d2d3 a7a5 d3e4 f5e4 b4a5 b8d7 b2c3 d8e7 b1d2 c7c6 d1c2 d7c5 e2d4 c8f5 d4f5 g6f5 d2b3 f6d7 c3d4 h7h5 f2f3 d7e5 f3e4 c5e4 d4e5 g7e5 b3d4 e5d4 e3d4 h5h4 f1f4 e7g7 g1h1 h4g3 g2e4 f5e4 c2e4 f8f4 e4f4 g3h2 a1e1 g7g6 f4h4 a8f8 h4h2 g6f5 h2g2 g8h7 e1e7 f8f7 e7f7 f5f7 g2h2 h7g7 h2d6 f7c4 d6e7 g7h6 e7b7 c4f1 h1h2 f1f2 h2h3 f2f3 h3h2 f3e2 h2h3 e2e3 h3g4 e3e4 g4g3 e4e3 g3g2 e3e4 g2h3 e4e3 h3g2 e3e2 g2g1 e2e1 g1h2 e1d2 h2g1 d2d4 g1h2 d4f2 h2h1 f2f3 h1h2 f3f2 h2h3 f2e3 h3g4 e3e4 g4g3 e4e5 g3g4
+Finished game 186 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 193 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Warning; Bestmove does not match beginning of last PV - move e4h1 from Koivisto9_3631
+Info; info depth 18 seldepth 38 score cp 1 nodes 262655 nps 972796 time 269 hashfull 890 pv e4f5 h3g2 f5d5 g2f2 d5a2 f2f3 a2a5 b7c6 h6g5 c6c1 g5h5 c1d1 a5e5 f3g2 h5g5 d1b3 e5e4 g2f2 e4d4 f2f3 d4e5 b3e3 e5e3 f3e3 g5f5 e3d2 f5e6 d2e2
+Position; startpos
+Moves; c2c4 f7f5 g2g3 g8f6 f1g2 g7g6 b2b4 e7e5 c1b2 d7d6 e2e3 f8g7 g1e2 e8g8 e1g1 e5e4 d2d3 a7a5 d3e4 f5e4 b4a5 b8d7 b2c3 d8e7 b1d2 c7c6 d1c2 d7c5 e2d4 c8f5 d4f5 g6f5 d2b3 f6d7 c3d4 h7h5 f2f3 d7e5 f3e4 c5e4 d4e5 g7e5 b3d4 e5d4 e3d4 h5h4 f1f4 e7g7 g1h1 h4g3 g2e4 f5e4 c2e4 f8f4 e4f4 g3h2 a1e1 g7g6 f4h4 a8f8 h4h2 g6f5 h2g2 g8h7 e1e7 f8f7 e7f7 f5f7 g2h2 h7g7 h2d6 f7c4 d6e7 g7h6 e7b7 c4f1 h1h2 f1f2 h2h3 f2f3 h3h2 f3e2 h2h3 e2e3 h3g4 e3e4 g4g3 e4e3 g3g2 e3e4 g2h3 e4e3 h3g2 e3e2 g2g1 e2e1 g1h2 e1d2 h2g1 d2d4 g1h2 d4f2 h2h1 f2f3 h1h2 f3f2 h2h3 f2e3 h3g4 e3e4 g4g3 e4e5 g3g4 e5e4 g4h3
+Finished game 185 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 194 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 190 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 195 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 187 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 196 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Warning; PV continues after fifty-move rule - move c7d6 from Seer2.8_3639
+Info; info depth 17 seldepth 25 score cp -16 nodes 13310 nps 665500 time 19 tbhits 0 pv c7d6 d5h1 d6c7 b3a4 c7d6 a4b5 d6c7 b5c5 d2e1 h1g2 e1d2 c5b5 d2c3 g2a8 c3d2 b5c5 d2c3 a8f3 c3e1 c5b5 c7d6 a5a6 
+Position; startpos
+Moves; e2e4 c7c5 g1f3 d7d6 d2d4 c5d4 f3d4 g8f6 b1c3 a7a6 f2f3 e7e5 d4b3 c8e6 c1e3 f8e7 d1d2 e8g8 e1c1 b8d7 g2g4 b7b5 a2a3 d8c7 g4g5 f6h5 c3d5 e6d5 e4d5 d7b6 b3a5 b6d5 d2d5 c7a5 c1b1 g7g6 f1d3 a8b8 d3e4 a5a4 c2c3 f8d8 f3f4 a4c4 h1f1 e5f4 e3f4 c4d5 e4d5 h5f4 f1f4 d8f8 d1f1 e7g5 f4f7 f8f7 f1f7 g8h8 f7a7 b8b6 h2h3 h7h5 b1c2 g5e3 b2b4 h5h4 a7d7 e3f4 d7b7 f4e3 b7f7 e3g1 f7e7 g1h2 e7b7 h2g1 c2d3 g1f2 b7b6 f2b6 d5b7 a6a5 b7c6 h8g7 d3e4 g7f7 c6b5 f7e6 b5c6 a5b4 c3b4 d6d5 c6d5 e6d6 d5a8 g6g5 e4d3 d6c7 a3a4 b6f2 d3d2 f2g3 a4a5 g3d6 d2c3 d6g3 c3b3 g3f2 a8f3 f2e1 f3g2 c7d6 g2h1 d6c7 b3a4 e1d2 h1g2 c7d6 a4b5 d6c7 g2f3 d2e1 b5c4 c7b8 f3g2 b8c7 g2h1 c7b8 h1d5 e1d2 c4b5 b8c7 d5a8 d2c3 b5c4 c3d2 a8e4 c7b8 e4g2 b8c7 g2f1 c7b8 c4b3 b8c7 b3a3 d2c3 f1e2 c3d2 a3b3 d2e1 e2f3 c7d6 b3a3 d6c7 f3g4 e1d2 g4e2 d2e1 a3a4 c7c6 e2h5 e1d2 h5g4 c6c7 a4b5 c7b7 b5c5 b7c7 g4e2 d2e1 c5b5 e1d2 e2h5 d2c3 b5c4 c3e1 h5g4 e1d2 g4f3 d2e1 f3d5 e1d2 c4b3
+Warning; PV continues after threefold repetition - move a2c2 from Stormphrax3_3485
+Info; info depth 15 seldepth 32 time 119 nodes 79400 nps 663860 score cp -55 wdl 3 839 158 hashfull 742 pv g2f1 c6f3 e3f3 d6d2 c2d3 f8e7 d3e2 d2a2 f3d3 b4c5 f2f4 a2a1 f1g2 a1a2 g2f1 a2a1 f1g2 a1a2 g2f1 a2c2 h4h5 c2b2 f1e1 c5b4 e1f1
+Position; startpos
+Moves; d2d4 g8f6 g1f3 b7b6 c1g5 e7e6 e2e4 h7h6 g5f6 d8f6 b1d2 c8b7 c2c3 f6d8 f1d3 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 b6c5 e4e5 d7d6 e5d6 d8d6 f1e1 d6c7 g2g3 b7d5 f3e5 b8d7 e5d7 c7d7 b2b3 a8d8 a1d1 d5b7 d3e4 b7c8 d2f3 d7c7 e2e3 e7f6 c3c4 f6b2 d1d8 f8d8 e1b1 b2f6 h2h4 g8f8 b1e1 a7a5 g1g2 f6e7 g2f1 c8d7 e1b1 d7e8 f1g2 f7f5 e4d3 e7f6 b1e1 e8c6 e3c5 c7d6 c5d6 d8d6 d3c2 f6c3 e1e3 c3b4
+Warning; PV continues after threefold repetition - move a2b2 from Stormphrax3_3485
+Info; info depth 16 seldepth 28 time 137 nodes 90969 nps 663759 score cp -54 wdl 3 841 156 hashfull 742 pv g2f1 c6f3 e3f3 d6d2 c2d3 f8e7 d3e2 d2a2 f3d3 b4c5 f2f4 a2a1 f1g2 a1a2 g2f1 a2a1 f1g2 a1a2 g2f1 a2b2 h4h5 b2a2 f1e1 a2a1 e1d2
+Position; startpos
+Moves; d2d4 g8f6 g1f3 b7b6 c1g5 e7e6 e2e4 h7h6 g5f6 d8f6 b1d2 c8b7 c2c3 f6d8 f1d3 f8e7 e1g1 e8g8 d1e2 c7c5 d4c5 b6c5 e4e5 d7d6 e5d6 d8d6 f1e1 d6c7 g2g3 b7d5 f3e5 b8d7 e5d7 c7d7 b2b3 a8d8 a1d1 d5b7 d3e4 b7c8 d2f3 d7c7 e2e3 e7f6 c3c4 f6b2 d1d8 f8d8 e1b1 b2f6 h2h4 g8f8 b1e1 a7a5 g1g2 f6e7 g2f1 c8d7 e1b1 d7e8 f1g2 f7f5 e4d3 e7f6 b1e1 e8c6 e3c5 c7d6 c5d6 d8d6 d3c2 f6c3 e1e3 c3b4
+Finished game 193 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 197 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 195 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 198 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 192 (Viridithas14_3653 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 199 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 189 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by fifty moves rule}
+Started game 200 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 191 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 201 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 188 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by stalemate}
+Started game 202 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 196 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 203 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 194 (Stormphrax3_3485 vs Kestrel-n3): 0-1 {Black mates}
+Started game 204 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 198 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 205 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 197 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 206 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 199 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 207 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 201 (Kestrel-n3 vs Seer2.8_3639): 1-0 {White mates}
+Started game 208 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 202 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 209 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 200 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+--------------------------------------------------
+Rank Name                             Elo        +/-       nElo        +/-      Games      Score       Draw           Ptnml(0-2)
+   1 Viridithas14_3653             100.42      81.66     159.99     120.38         32      64.1%      31.2%      [1, 0, 5, 9, 1]
+   2 Koivisto9_3631                 94.21      70.04     167.62     116.78         34      63.2%      47.1%      [0, 1, 8, 6, 2]
+   3 Seer2.8_3639                   72.57      80.16     111.01     116.78         34      60.3%      35.3%      [0, 3, 6, 6, 2]
+   4 Clover4.1_3585                 30.74      93.58      39.51     116.78         34      54.4%      29.4%      [1, 4, 5, 5, 2]
+   5 Stormphrax5_3616               20.46     100.74      24.45     116.78         34      52.9%      29.4%      [0, 7, 5, 1, 4]
+   6 Kestrel-n3                    -37.99      35.45     -51.94      47.91        202      44.6%      36.6%  [12, 27, 37, 21, 4]
+   7 Stormphrax3_3485              -83.31      81.72    -126.34     116.78         34      38.2%      47.1%      [2, 6, 8, 0, 1]
+--------------------------------------------------
+Started game 210 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 203 (Kestrel-n3 vs Viridithas14_3653): 0-1 {Black mates}
+Started game 211 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 204 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 212 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 205 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 213 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 207 (Kestrel-n3 vs Clover4.1_3585): 1-0 {White mates}
+Started game 214 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 210 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 215 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 206 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 216 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 213 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 217 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Finished game 209 (Kestrel-n3 vs Stormphrax5_3616): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 218 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 208 (Clover4.1_3585 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 219 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 211 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 220 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 212 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Started game 221 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 215 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by insufficient mating material}
+Started game 222 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 214 (Seer2.8_3639 vs Kestrel-n3): 1-0 {White mates}
+Started game 223 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 216 (Viridithas14_3653 vs Kestrel-n3): 0-1 {Black mates}
+Started game 224 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 219 (Kestrel-n3 vs Clover4.1_3585): 0-1 {Black mates}
+Started game 225 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 218 (Stormphrax3_3485 vs Kestrel-n3): 0-1 {Black mates}
+Started game 226 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 217 (Kestrel-n3 vs Stormphrax3_3485): 0-1 {Black mates}
+Started game 227 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 220 (Clover4.1_3585 vs Kestrel-n3): 1-0 {White mates}
+Started game 228 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 221 (Kestrel-n3 vs Stormphrax5_3616): 1-0 {White mates}
+Started game 229 of 240 (Kestrel-n3 vs Stormphrax3_3485)
+Warning; Bestmove does not match beginning of last PV - move b4a4 from Koivisto9_3631
+Info; info depth 19 seldepth 31 score cp 0 nodes 1176582 nps 993734 time 1183 hashfull 880 pv b4b6 e6d7 b6g6 d7c7 b1c2 c7b8 c2d3 h8h3 d3d4 h3h4 d4c5 d5d4 a6a7 b8a7 c5c4 h4h8 c4d4 a7b7 g6g2 b7c7 d4e3 c7d7 e3d2
+Position; startpos
+Moves; e2e4 e7e6 d2d4 d7d5 e4d5 e6d5 f1d3 c7c5 d4c5 f8c5 g1f3 g8f6 e1g1 e8g8 c1g5 h7h6 g5h4 g7g5 h4g3 b8c6 b1c3 c8g4 d1d2 g4f3 g2f3 c6d4 g1g2 f6h5 f3f4 f7f5 g2h1 a8c8 c3b5 d4e6 f4g5 h6g5 b2b4 c5b6 g3d6 f8f7 a1e1 e6f4 d6e5 c8c6 b5d4 b6d4 e5d4 f4d3 c2d3 g8h7 e1e5 h5g7 f1e1 c6h6 f2f3 g5g4 f3g4 f5g4 e5g5 g7f5 g5g4 f5d4 g4d4 d8f8 d4g4 f7f1 e1f1 f8f1 g4g1 f1f3 d2g2 h6h3 g1e1 f3g2 h1g2 h3d3 e1e7 h7g6 a2a4 a7a5 e7b7 a5b4 b7b4 d3a3 h2h4 g6f6 g2f1 a3a2 h4h5 f6g5 f1e1 g5h5 e1d1 h5g6 d1c1 g6f5 c1b1 a2h2 a4a5 h2h8 a5a6 f5e6
+Finished game 226 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 230 of 240 (Stormphrax3_3485 vs Kestrel-n3)
+Finished game 224 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by insufficient mating material}
+Started game 231 of 240 (Kestrel-n3 vs Clover4.1_3585)
+Finished game 222 (Stormphrax5_3616 vs Kestrel-n3): 1-0 {White mates}
+Started game 232 of 240 (Clover4.1_3585 vs Kestrel-n3)
+Finished game 223 (Kestrel-n3 vs Koivisto9_3631): 0-1 {Black mates}
+Started game 233 of 240 (Kestrel-n3 vs Stormphrax5_3616)
+Finished game 225 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by fifty moves rule}
+Started game 234 of 240 (Stormphrax5_3616 vs Kestrel-n3)
+Finished game 228 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Started game 235 of 240 (Kestrel-n3 vs Koivisto9_3631)
+Finished game 229 (Kestrel-n3 vs Stormphrax3_3485): 1-0 {White mates}
+Started game 236 of 240 (Koivisto9_3631 vs Kestrel-n3)
+Finished game 227 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by fifty moves rule}
+Started game 237 of 240 (Kestrel-n3 vs Seer2.8_3639)
+Finished game 230 (Stormphrax3_3485 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 238 of 240 (Seer2.8_3639 vs Kestrel-n3)
+Finished game 234 (Stormphrax5_3616 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 239 of 240 (Kestrel-n3 vs Viridithas14_3653)
+Finished game 236 (Koivisto9_3631 vs Kestrel-n3): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 240 of 240 (Viridithas14_3653 vs Kestrel-n3)
+Finished game 232 (Clover4.1_3585 vs Kestrel-n3): 1-0 {White mates}
+Finished game 233 (Kestrel-n3 vs Stormphrax5_3616): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 231 (Kestrel-n3 vs Clover4.1_3585): 1/2-1/2 {Draw by insufficient mating material}
+Finished game 237 (Kestrel-n3 vs Seer2.8_3639): 1/2-1/2 {Draw by 3-fold repetition}
+Finished game 235 (Kestrel-n3 vs Koivisto9_3631): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 240 (Viridithas14_3653 vs Kestrel-n3): 1-0 {White mates}
+Warning; PV continues after fifty-move rule - move c2b1 from Seer2.8_3639
+Info; info depth 9 seldepth 12 score cp 12 nodes 1763 nps 881500 time 1 tbhits 0 pv d4c3 b3c5 c3b2 c5d3 b2c2 d3c5 g3h4 c5e6 h4e7 c6d5 c2b1 
+Position; startpos
+Moves; c2c4 g8f6 b1c3 c7c5 g2g3 g7g6 f1g2 f8g7 e2e3 b8c6 g1e2 d7d6 b2b3 c8d7 c1b2 e8g8 d2d4 c5d4 e3d4 e7e5 e1g1 d7f5 h2h3 h7h5 d1d2 f8e8 d4e5 d6e5 a1d1 d8d2 d1d2 a8d8 f1d1 d8d2 d1d2 g7f8 c3b5 f6e4 g2e4 f5e4 b5d6 f8d6 d2d6 e4f5 g1h2 f7f6 e2c3 e8d8 d6d8 c6d8 f2f4 g8f7 f4e5 f6e5 h3h4 f7e6 h2g2 d8f7 b2c1 a7a6 g2f3 f5c2 c1d2 e6d7 d2c1 c2f5 f3f2 d7c6 f2e2 b7b5 c4b5 a6b5 c1a3 f7h6 a3f8 h6g4 a2a4 b5a4 b3a4 f5e6 f8e7 g4h6 e7g5 e6c4 e2e1 h6f5 e1f2 c4a6 g5e3 a6b7 c3e4 c6d5 e4d2 b7c6 a4a5 c6b7 e3a7 b7a6 d2b3 f5d6 b3c5 a6b5 a7b6 d5c6 c5e6 b5a6 e6f8 a6d3 b6e3 d6e4 f2f3 e4f6 f8e6 d3c4 e6g5 c4d3 e3g1 c6d5 g1b6 f6g4 f3g2 d3e2 g5h3 e2b5 h3f2 g4h6 f2d1 b5a6 d1e3 d5c6 g2f2 h6f7 g3g4 f7d6 f2g2 a6e2 b6a7 h5g4 a7b8 d6e4 b8e5 c6b7 e3c2 e2f3 g2g1 b7a6 e5c7 g4g3 c2d4 f3g4 c7d8 g4h3 d4e2 h3g4 e2f4 g4f3 f4g6 e4d6 g6e5 f3e2 g1g2 d6f5 e5g6 e2d3 d8b6 d3e4 g2h3 e4f3 b6c7 g3g2 h3h2 f3e4 c7b6 a6b5 h2g1 e4f3 g1f2 g2g1q f2g1 f3h5 g6f4 f5h4 f4h5 h4f3 g1f2 f3e5 f2e2 e5c6 e2d3 c6a5 b6f2 a5c6 h5f4 c6e5 d3c3 e5f3 f4h5 b5c6 c3c4 f3e5 c4d4 e5f3 d4e4 f3g5 e4f5 g5f3 f5f4 f3d2 f4e5 d2f3 e5f5 c6d6 f2e3 f3h4 f5e4 h4g6 e3d2 g6e7 d2b4 d6d7 h5f4 e7c8 e4e5 d7c6 b4e1 c8d6 e1g3 d6c4 e5f5 c4d6 f5e6 d6e4 g3e1 e4d6 e1h4 d6e4 e6e5 e4d6 f4e2 c6d7 h4f2 d6f7 e5d5 f7d6 e2g1 d6b5 g1h3 b5c7 d5e5 c7e6 f2g3 d7e7 g3h4 e7d7 h3g1 e6d8 e5d5 d8c6 h4g3 c6b4 d5e4 d7c6 e4d4 b4c2 d4d3 c2b4 d3c4 b4d5 c4d4 d5e7 g3h2 e7f5 d4e5 f5e3 e5e4 e3c4 h2g3 c4d2 e4d4 d2b3
+Finished game 238 (Seer2.8_3639 vs Kestrel-n3): 1/2-1/2 {Draw by fifty moves rule}
+Finished game 239 (Kestrel-n3 vs Viridithas14_3653): 1/2-1/2 {Draw by fifty moves rule}
+--------------------------------------------------
+Rank Name                             Elo        +/-       nElo        +/-      Games      Score       Draw           Ptnml(0-2)
+   1 Viridithas14_3653             107.54      78.33     160.83     107.67         40      65.0%      25.0%     [1, 1, 5, 11, 2]
+   2 Koivisto9_3631                 98.07      61.73     182.61     107.67         40      63.7%      45.0%      [0, 1, 9, 8, 2]
+   3 Seer2.8_3639                   70.44      69.23     114.24     107.67         40      60.0%      40.0%      [0, 3, 8, 7, 2]
+   4 Clover4.1_3585                 43.66      89.80      54.13     107.67         40      56.2%      25.0%      [1, 5, 5, 6, 3]
+   5 Stormphrax5_3616               17.39      84.92      22.52     107.67         40      52.5%      40.0%      [0, 7, 8, 1, 4]
+   6 Kestrel-n3                    -40.72      32.06     -56.51      43.96        240      44.2%      36.7%  [14, 33, 44, 25, 4]
+   7 Stormphrax3_3485              -88.74      71.51    -141.84     107.67         40      37.5%      45.0%      [2, 8, 9, 0, 1]
+--------------------------------------------------
+Finished match
+Total Time: 00:34:07 (hours:minutes:seconds)
+

@@ -1,0 +1,46 @@
+torch=2.11.0+cu128 device=cuda
+NVIDIA GeForce RTX 3060 Ti
+architecture: HL=1024 inputs=6144 outputs=8
+Loaded 184,248,937 records (5.896 GB) in 4.90s; permutation adds 0.737 GB
+bad_records_masked=1
+sb=1/18 loss=0.0037838 pos/s=398,289 elapsed=251.1s lr=0.0009924442 wdl=0.3000
+bad_records_masked=0
+sb=2/18 loss=0.0030395 pos/s=395,881 elapsed=503.7s lr=0.0009700014 wdl=0.3000
+bad_records_masked=1
+sb=3/18 loss=0.0028022 pos/s=410,516 elapsed=747.3s lr=0.0009333536 wdl=0.3000
+Saved ..\nets\n4\n4-sb3.pt and .knn
+bad_records_masked=0
+sb=4/18 loss=0.0026796 pos/s=398,817 elapsed=998.7s lr=0.0008836142 wdl=0.3000
+bad_records_masked=1
+sb=5/18 loss=0.0025688 pos/s=411,163 elapsed=1242.0s lr=0.0008222947 wdl=0.3000
+bad_records_masked=0
+sb=6/18 loss=0.0024790 pos/s=398,029 elapsed=1493.2s lr=0.0007512582 wdl=0.3000
+Saved ..\nets\n4\n4-sb6.pt and .knn
+bad_records_masked=0
+sb=7/18 loss=0.0024267 pos/s=410,870 elapsed=1736.8s lr=0.0006726632 wdl=0.3000
+bad_records_masked=1
+sb=8/18 loss=0.0023384 pos/s=398,742 elapsed=1987.7s lr=0.0005888978 wdl=0.3000
+bad_records_masked=1
+sb=9/18 loss=0.0023176 pos/s=411,849 elapsed=2230.5s lr=0.0005025071 wdl=0.3000
+Saved ..\nets\n4\n4-sb9.pt and .knn
+bad_records_masked=0
+sb=10/18 loss=0.0022246 pos/s=398,028 elapsed=2481.9s lr=0.0004161163 wdl=0.3000
+bad_records_masked=1
+sb=11/18 loss=0.0022281 pos/s=410,924 elapsed=2725.3s lr=0.0003323502 wdl=0.3000
+bad_records_masked=1
+sb=12/18 loss=0.0021318 pos/s=396,179 elapsed=2977.7s lr=0.0002537541 wdl=0.3000
+Saved ..\nets\n4\n4-sb12.pt and .knn
+bad_records_masked=0
+sb=13/18 loss=0.0021399 pos/s=398,881 elapsed=3229.3s lr=0.0001827162 wdl=0.3000
+bad_records_masked=1
+sb=14/18 loss=0.0020733 pos/s=410,902 elapsed=3472.7s lr=0.0001213949 wdl=0.3000
+bad_records_masked=1
+sb=15/18 loss=0.0020679 pos/s=398,026 elapsed=3724.0s lr=7.165355e-05 wdl=0.3000
+Saved ..\nets\n4\n4-sb15.pt and .knn
+bad_records_masked=0
+sb=16/18 loss=0.0020333 pos/s=411,036 elapsed=3967.5s lr=3.500346e-05 wdl=0.3000
+bad_records_masked=1
+sb=17/18 loss=0.0020252 pos/s=398,799 elapsed=4218.2s lr=1.255828e-05 wdl=0.3000
+bad_records_masked=0
+sb=18/18 loss=0.0020103 pos/s=411,311 elapsed=4461.4s lr=5e-06 wdl=0.3000
+Saved ..\nets\n4\n4-sb18.pt and .knn

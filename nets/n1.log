@@ -1,0 +1,16 @@
+torch=2.11.0+cu128 device=cuda
+NVIDIA GeForce RTX 3060 Ti
+architecture: HL=512 inputs=3072 outputs=8
+Loaded 74,904,275 records (2.397 GB) in 22.99s; permutation adds 0.300 GB
+sb=1/8 loss=0.0040943 pos/s=568,231 elapsed=176.0s lr=0.000962331 wdl=0.0000
+sb=2/8 loss=0.0033317 pos/s=589,352 elapsed=345.7s lr=0.0008550347 wdl=0.0000
+Saved ..\nets\n1\n1-sb2.pt and .knn
+sb=3/8 loss=0.0031225 pos/s=517,155 elapsed=539.3s lr=0.0006944467 wdl=0.0000
+sb=4/8 loss=0.0029645 pos/s=706,597 elapsed=680.9s lr=0.0005050159 wdl=0.0000
+Saved ..\nets\n1\n1-sb4.pt and .knn
+sb=5/8 loss=0.0028736 pos/s=725,533 elapsed=818.8s lr=0.0003155827 wdl=0.0000
+sb=6/8 loss=0.0027963 pos/s=671,029 elapsed=967.9s lr=0.0001549878 wdl=0.0000
+Saved ..\nets\n1\n1-sb6.pt and .knn
+sb=7/8 loss=0.0027283 pos/s=729,582 elapsed=1105.0s lr=4.768115e-05 wdl=0.0000
+sb=8/8 loss=0.0026998 pos/s=709,802 elapsed=1245.9s lr=1e-05 wdl=0.0000
+Saved ..\nets\n1\n1-sb8.pt and .knn
